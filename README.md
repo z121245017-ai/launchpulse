@@ -33,7 +33,7 @@ For development run `npm run dev`, then open the local URL printed by Vite. For 
 ```sh
 python3 scripts/offline-qa.py --report .work/replay.json
 # To test the actual ZIP, replace the argument below with its local path.
-python3 scripts/offline-qa.py --zip ../LaunchPulse_CoinGecko_Track1_Gemini_20261202.zip --report .work/zip-replay.json
+python3 scripts/offline-qa.py --zip /path/to/launchpulse-v1.0.0.zip --report .work/zip-replay.json
 ```
 
 Each command creates a new empty temporary directory. On macOS the runner denies non-loopback IP connections at OS level before installing packages. Other systems need equivalent local network isolation. The suite checks a denied connection, the complete member manifest, the lock-verified install, tests, the byte-identical Vite site and single file, typed publication outputs, independent Decimal calculations, browser downloads, decoded video and privacy. Registry audits were run online against the pinned lock and are included as dated receipts. Exact reference rendering and decoded PNG hashes use the recorded browser and FFmpeg build. [Offline acceptance](docs/qa/offline.json) · [Decimal](docs/qa/decimal.json) · [Browser](docs/qa/chromium.json) · [Film](docs/qa/video.json).
