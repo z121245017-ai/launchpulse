@@ -1,0 +1,21 @@
+{
+  "registry": "https://registry.npmjs.org/",
+  "capturedDateUtc": "2026-12-02",
+  "lockSHA256": "661fe94b16779a826115b84316673b275ec0f909fdd5f3c42fd62e83e3989214",
+  "all": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "production": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  }
+}

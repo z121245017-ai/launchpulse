@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "mode": "public",
+  "categories": 8,
+  "receipts": [
+    {
+      "id": "live-ec292ed623afac8852",
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "retrieved_at_utc": "2026-12-02T10:17:37.787Z",
+      "sha256": "ec292ed623afac8852db786ae04d02c0d50a75df54f7b3412051dbbade88a517",
+      "file": ""
+    }
+  ]
+}

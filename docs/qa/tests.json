@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "vitest": "4.1.12",
+  "node": "24.14.1",
+  "tests": 65,
+  "failed": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "file": "access-cli.test.ts",
+      "tests": 3
+    },
+    {
+      "file": "live.test.ts",
+      "tests": 15
+    },
+    {
+      "file": "publishing.test.ts",
+      "tests": 9
+    },
+    {
+      "file": "study.test.ts",
+      "tests": 38
+    }
+  ]
+}

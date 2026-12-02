@@ -1,0 +1,9 @@
+1/5 DeFi recorded the largest change in the fixed basket, +0.37 pp of attributed market-cap share over the observation week. [E1]
+
+2/5 RWA moved -0.29 pp on the same paired observations. This change measures relative capitalization, not investor deposits or withdrawals. [E2]
+
+3/5 Separately, the published Decentralized Finance (DeFi) category changed -1.89% in capitalization over the latest reported day. This provider category includes assets across chains. [E3]
+
+4/5 In the selected multi-venue pool sample, 1 of 4 observed at age 30 days met the current definition. Unobserved cases stay outside this denominator. [E4]
+
+5/5 Source receipts for every claim are in the accompanying LaunchPulse weekly note. Data provided by CoinGecko https://www.coingecko.com/ · On-chain data provided by GeckoTerminal https://www.geckoterminal.com/

@@ -1,0 +1,24 @@
+import {readFileSync} from 'node:fs';
+import {it,expect,vi} from 'vitest';
+import type {Snapshot} from '../core/schema.ts';
+import {readPublic,validAddress,livePool,liveCategories} from '../core/live.ts';
+import type {Access} from '../core/live.ts';
+const s:Snapshot=JSON.parse(readFileSync('data/snapshot.json','utf8')),pub:Access={mode:'public',key:''},p=s.pools[0];
+const data=(id:string)=>JSON.parse(readFileSync('data/'+s.receipts[id].file,'utf8'));
+const send=(d:unknown)=>new Response(JSON.stringify(d));
+const identity=()=>{const [id,index]=p.meta.split('#/data/');return {data:data(id).data[Number(index)]};};
+it('validates actual 32-byte Base58 pool addresses',()=>{expect(validAddress(p.address)).toBe(true);expect(validAddress('1'.repeat(33))).toBe(false);expect(validAddress('0'.repeat(32))).toBe(false);});
+it.each([['public','chain','https://api.geckoterminal.com/api/v2',null],['public','market','https://api.coingecko.com/api/v3',null],['demo','chain','https://api.coingecko.com/api/v3/onchain','x-cg-demo-api-key'],['analyst','market','https://pro-api.coingecko.com/api/v3','x-cg-pro-api-key']] as const)('routes %s %s to its permitted host',async(mode,service,host,header)=>{
+ const stub:typeof fetch=async(u,opt)=>{expect(String(u)).toBe(host+'/test');expect(new Headers(opt?.headers).get(header??'missing')).toBe(header?'unit-fixture':null);expect(opt?.redirect).toBe('error');return send({ok:true});};
+ const r=await readPublic(service,'/test',{mode,key:'unit-fixture'},()=>{},undefined,stub);expect(r.receipt.sha256).toHaveLength(64);
+});
+it('rejects a keyed mode with no credential',async()=>expect(readPublic('market','/test',{mode:'demo',key:''},()=>{})).rejects.toThrow('Enter a key'));
+it('honors a short 429 Retry-After then succeeds once',async()=>{let count=0;const status=vi.fn();const f=async()=>++count===1?new Response('',{status:429,headers:{'Retry-After':'0'}}):send([]);await readPublic('market','/test',pub,status,undefined,f);expect(count).toBe(2);expect(status).toHaveBeenCalledOnce();});
+it('does not retry beyond the requested long wait',async()=>{const f=vi.fn(async()=>new Response('',{status:429,headers:{'Retry-After':'600'}}));await expect(readPublic('market','/test',pub,()=>{},undefined,f)).rejects.toThrow('later retry');expect(f).toHaveBeenCalledOnce();});
+it('reports a second 429 or 500 with its status',async()=>{for(const code of [429,500])await expect(readPublic('market','/test',pub,()=>{},undefined,async()=>new Response('',{status:code,headers:{'Retry-After':'0'}}))).rejects.toThrow(String(code));});
+it('cancels an in-progress backoff without a second request',async()=>{const ctrl=new AbortController();const f=vi.fn(async()=>new Response('',{status:429}));await expect(readPublic('market','/test',pub,()=>ctrl.abort(),ctrl.signal,f)).rejects.toThrow('Canceled');expect(f).toHaveBeenCalledOnce();});
+it('rejects a non-provider route before reading',async()=>expect(readPublic('market','/https://elsewhere',pub,()=>{})).rejects.toThrow('route'));
+it('rejects wrong returned pool and mint identities',async()=>{await expect(livePool(s,p.address,pub,()=>{},undefined,async()=>send({data:{id:'incorrect'}}))).rejects.toThrow('identity');const calls=[identity(),{meta:{base:{address:'foreign'}}}];await expect(livePool(s,p.address,pub,()=>{},undefined,async()=>send(calls.shift()))).rejects.toThrow('token identity');});
+it('rejects malformed OHLCV even when both mints match',async()=>{const c=data(p.barsId);c.data.attributes.ohlcv_list=[[1,1,1,2,2,2]];const q=[identity(),c];await expect(livePool(s,p.address,pub,()=>{},undefined,async()=>send(q.shift()))).rejects.toThrow('Invalid completed');});
+it('retains the prior capture on an invalid live category response',async()=>{await expect(liveCategories(s,pub,()=>{},undefined,async()=>send([]))).rejects.toThrow('omitted');expect(s.sectors[0].ref.startsWith('categories#')).toBe(true);});
+it('replaces only the published tape and adds a hashed receipt',async()=>{const next=await liveCategories(s,pub,()=>{},undefined,async()=>send(data('categories')));expect(next.anchor).toBe(s.anchor);expect(next.sectors[0].members).toBe(s.sectors[0].members);expect(next.sectors[0].ref).toMatch(/^live-/);});

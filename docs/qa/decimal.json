@@ -1,0 +1,35 @@
+{
+  "scenarios": 10,
+  "sourceBodies": 133,
+  "pools": 57,
+  "landmarkOutcomes": 3420,
+  "aggregateRows": 200,
+  "typedCsvRows": 26720,
+  "typedCsvCells": 206200,
+  "defaultRates": [
+    {
+      "day": 7,
+      "pass": 4,
+      "observed": 8,
+      "young": 12,
+      "followup": 3,
+      "missing": 34,
+      "unknown": 49
+    },
+    {
+      "day": 30,
+      "pass": 1,
+      "observed": 4,
+      "young": 28,
+      "followup": 0,
+      "missing": 25,
+      "unknown": 53
+    }
+  ],
+  "marketThemes": 7,
+  "mintMappedAssets": 17,
+  "pairedAssets": 16,
+  "resolvedPointers": 2399,
+  "result": "PASS",
+  "decimalPrecision": 50
+}

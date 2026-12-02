@@ -1,0 +1,55 @@
+{
+  "result": "PASS",
+  "outboundNetwork": "OS-level denied before dependency installation; browser contexts offline",
+  "cleanInstall": "lock-verified npm ci --offline",
+  "node": "24.14.1",
+  "vitest": 65,
+  "tinypool": false,
+  "snapshotSHA256": "8db010dddef3322e6d073e4758ee981d6535492b08d7cc552983e7f33db42c96",
+  "byteIdenticalDist": {
+    "offline.html": "1dbfbbf5df0e7a58e59e185876ff42d157dcf6fe4099b4fbe3ab1cc0768ac0f0",
+    "index.html": "a870d487dc3d719ebf16c3ff325d23a564fd65fa78a426f5c65803d939e849ee",
+    "assets/index-D0GQoAF7.js": "8840967a94ba0523ca8d4e610762975d2c0e2c64829122ac964a2193a1350d7e",
+    "assets/style-BvRFhBrF.css": "a634ef62273acac14f9cbd1a0cd82fa44daae93260e2104845f92e30ece8e5a6"
+  },
+  "byteIdenticalPublications": {
+    "weekly-note.txt": "3b75ebc50a2b61e2a0e7dbf8b066cb50e7c111e0a4180e997986baef6dbd2828",
+    "study.json": "9a1cc6cc1baa350b8fb5c593b39ba8d762f46ab4737cc1ac863b2b331a6036c9",
+    "x-thread.txt": "d655c521db9397d7dde28eaa254b67b82d8b873591df29f806c1cd11a343a7e0",
+    "study.csv": "4ab7e1a423390d4306b106392cb1953167ca998a3e6b4cd1efe624cbacf7b9b2",
+    "weekly-note.md": "d97e4a2b9f18d0dd34fe76c8d62ff3ee202530745e41adf2148972b9515291ac"
+  },
+  "decimalLandmarks": 3420,
+  "typedCsvCells": 206200,
+  "chromium": "147.0.7727.15",
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      768,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      740
+    ]
+  ],
+  "browserDownloads": 40,
+  "offlineExternalRequests": 0,
+  "overflowPx": 0,
+  "browserErrors": 0,
+  "videoFrames": 2112,
+  "videoSHA256": "b6ab9b93c3f97c01931423ee8d9b692a5c853336b948c0af1e592b1f6084553a",
+  "privacy": "PASS",
+  "auditRegistryReceipts": {
+    "all": 0,
+    "production": 0
+  },
+  "lockSHA256": "661fe94b16779a826115b84316673b275ec0f909fdd5f3c42fd62e83e3989214"
+}

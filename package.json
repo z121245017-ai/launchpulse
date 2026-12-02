@@ -1,0 +1,30 @@
+{
+  "name": "launchpulse-research-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "live": "node --use-env-proxy --env-file-if-exists=.env scripts/live-read.mjs",
+    "test": "vitest run --maxWorkers=2",
+    "build": "tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "verify:data": "python3 scripts/freeze.py --verify",
+    "report": "node core/cli.ts",
+    "qa:browser": "node scripts/browser.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "4.1.12",
+    "playwright-core": "1.65.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.2.0",
+    "@fontsource-variable/dm-sans": "^5.2.0"
+  }
+}

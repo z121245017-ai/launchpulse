@@ -1,0 +1,373 @@
+{
+  "mode": "offline file URL with network disabled",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": [
+        {
+          "view": "survival",
+          "px": 0
+        },
+        {
+          "view": "pool receipt",
+          "px": 0
+        },
+        {
+          "view": "rotation",
+          "px": 0
+        },
+        {
+          "view": "studio",
+          "px": 0
+        },
+        {
+          "view": "sources",
+          "px": 0
+        }
+      ],
+      "errors": [],
+      "externalRequests": [],
+      "flows": [
+        "age drill-down, real threshold crossing, DBC right censor, peak, invalid export guard",
+        "sector sources, both metrics, denominator ledger, weekly citations, three clipboard formats",
+        "SVG, 1600×900 PNG and standalone iframe from both chart types opened; Markdown, text, JSON and CSV read back",
+        "root sources, optional credential controls, invalid address rejection and restore"
+      ],
+      "exports": [
+        {
+          "action": "save-md",
+          "bytes": 148676,
+          "sha256": "d97e4a2b9f18d0dd34fe76c8d62ff3ee202530745e41adf2148972b9515291ac"
+        },
+        {
+          "action": "save-txt",
+          "bytes": 130371,
+          "sha256": "3b75ebc50a2b61e2a0e7dbf8b066cb50e7c111e0a4180e997986baef6dbd2828"
+        },
+        {
+          "action": "svg",
+          "bytes": 5840,
+          "sha256": "bd84110a7df38652c4cbc3183ffbfbfb46c7f4e1a338e652371b0e684d332c0b"
+        },
+        {
+          "action": "png",
+          "bytes": 148310,
+          "sha256": "4f8038166b90be5ae2b4ea63b06a59080bacc743aca00d34105b782a354a2732"
+        },
+        {
+          "action": "html",
+          "bytes": 9521,
+          "sha256": "36e84fbf8469a141d121626f6415823ba2d536389ab50295f906d81b70b43f85"
+        },
+        {
+          "action": "svg",
+          "bytes": 4821,
+          "sha256": "7eadc008243bf1852875e1e5f53ba6e627d95a7d025b7d8b854bcb9e5a55ab69"
+        },
+        {
+          "action": "png",
+          "bytes": 160142,
+          "sha256": "d4719bb8b2fa47742343b3075468c1959624b9298f00ff93296bd0bf5a467b05"
+        },
+        {
+          "action": "html",
+          "bytes": 8236,
+          "sha256": "ff9fc98045520474e8974af84ccef5e738b759435c8cd0b387784d1265c88112"
+        },
+        {
+          "action": "json",
+          "bytes": 1010836,
+          "sha256": "9a1cc6cc1baa350b8fb5c593b39ba8d762f46ab4737cc1ac863b2b331a6036c9"
+        },
+        {
+          "action": "csv",
+          "bytes": 1444834,
+          "sha256": "4ab7e1a423390d4306b106392cb1953167ca998a3e6b4cd1efe624cbacf7b9b2"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "overflow": [
+        {
+          "view": "survival",
+          "px": 0
+        },
+        {
+          "view": "pool receipt",
+          "px": 0
+        },
+        {
+          "view": "rotation",
+          "px": 0
+        },
+        {
+          "view": "studio",
+          "px": 0
+        },
+        {
+          "view": "sources",
+          "px": 0
+        }
+      ],
+      "errors": [],
+      "externalRequests": [],
+      "flows": [
+        "age drill-down, real threshold crossing, DBC right censor, peak, invalid export guard",
+        "sector sources, both metrics, denominator ledger, weekly citations, three clipboard formats",
+        "SVG, 1600×900 PNG and standalone iframe from both chart types opened; Markdown, text, JSON and CSV read back",
+        "root sources, optional credential controls, invalid address rejection and restore"
+      ],
+      "exports": [
+        {
+          "action": "save-md",
+          "bytes": 148676,
+          "sha256": "d97e4a2b9f18d0dd34fe76c8d62ff3ee202530745e41adf2148972b9515291ac"
+        },
+        {
+          "action": "save-txt",
+          "bytes": 130371,
+          "sha256": "3b75ebc50a2b61e2a0e7dbf8b066cb50e7c111e0a4180e997986baef6dbd2828"
+        },
+        {
+          "action": "svg",
+          "bytes": 5840,
+          "sha256": "bd84110a7df38652c4cbc3183ffbfbfb46c7f4e1a338e652371b0e684d332c0b"
+        },
+        {
+          "action": "png",
+          "bytes": 148310,
+          "sha256": "4f8038166b90be5ae2b4ea63b06a59080bacc743aca00d34105b782a354a2732"
+        },
+        {
+          "action": "html",
+          "bytes": 9521,
+          "sha256": "36e84fbf8469a141d121626f6415823ba2d536389ab50295f906d81b70b43f85"
+        },
+        {
+          "action": "svg",
+          "bytes": 4821,
+          "sha256": "7eadc008243bf1852875e1e5f53ba6e627d95a7d025b7d8b854bcb9e5a55ab69"
+        },
+        {
+          "action": "png",
+          "bytes": 160142,
+          "sha256": "d4719bb8b2fa47742343b3075468c1959624b9298f00ff93296bd0bf5a467b05"
+        },
+        {
+          "action": "html",
+          "bytes": 8236,
+          "sha256": "ff9fc98045520474e8974af84ccef5e738b759435c8cd0b387784d1265c88112"
+        },
+        {
+          "action": "json",
+          "bytes": 1010836,
+          "sha256": "9a1cc6cc1baa350b8fb5c593b39ba8d762f46ab4737cc1ac863b2b331a6036c9"
+        },
+        {
+          "action": "csv",
+          "bytes": 1444834,
+          "sha256": "4ab7e1a423390d4306b106392cb1953167ca998a3e6b4cd1efe624cbacf7b9b2"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": [
+        {
+          "view": "survival",
+          "px": 0
+        },
+        {
+          "view": "pool receipt",
+          "px": 0
+        },
+        {
+          "view": "rotation",
+          "px": 0
+        },
+        {
+          "view": "studio",
+          "px": 0
+        },
+        {
+          "view": "sources",
+          "px": 0
+        }
+      ],
+      "errors": [],
+      "externalRequests": [],
+      "flows": [
+        "age drill-down, real threshold crossing, DBC right censor, peak, invalid export guard",
+        "sector sources, both metrics, denominator ledger, weekly citations, three clipboard formats",
+        "SVG, 1600×900 PNG and standalone iframe from both chart types opened; Markdown, text, JSON and CSV read back",
+        "root sources, optional credential controls, invalid address rejection and restore"
+      ],
+      "exports": [
+        {
+          "action": "save-md",
+          "bytes": 148676,
+          "sha256": "d97e4a2b9f18d0dd34fe76c8d62ff3ee202530745e41adf2148972b9515291ac"
+        },
+        {
+          "action": "save-txt",
+          "bytes": 130371,
+          "sha256": "3b75ebc50a2b61e2a0e7dbf8b066cb50e7c111e0a4180e997986baef6dbd2828"
+        },
+        {
+          "action": "svg",
+          "bytes": 5840,
+          "sha256": "bd84110a7df38652c4cbc3183ffbfbfb46c7f4e1a338e652371b0e684d332c0b"
+        },
+        {
+          "action": "png",
+          "bytes": 148310,
+          "sha256": "4f8038166b90be5ae2b4ea63b06a59080bacc743aca00d34105b782a354a2732"
+        },
+        {
+          "action": "html",
+          "bytes": 9521,
+          "sha256": "36e84fbf8469a141d121626f6415823ba2d536389ab50295f906d81b70b43f85"
+        },
+        {
+          "action": "svg",
+          "bytes": 4821,
+          "sha256": "7eadc008243bf1852875e1e5f53ba6e627d95a7d025b7d8b854bcb9e5a55ab69"
+        },
+        {
+          "action": "png",
+          "bytes": 160142,
+          "sha256": "d4719bb8b2fa47742343b3075468c1959624b9298f00ff93296bd0bf5a467b05"
+        },
+        {
+          "action": "html",
+          "bytes": 8236,
+          "sha256": "ff9fc98045520474e8974af84ccef5e738b759435c8cd0b387784d1265c88112"
+        },
+        {
+          "action": "json",
+          "bytes": 1010836,
+          "sha256": "9a1cc6cc1baa350b8fb5c593b39ba8d762f46ab4737cc1ac863b2b331a6036c9"
+        },
+        {
+          "action": "csv",
+          "bytes": 1444834,
+          "sha256": "4ab7e1a423390d4306b106392cb1953167ca998a3e6b4cd1efe624cbacf7b9b2"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "overflow": [
+        {
+          "view": "survival",
+          "px": 0
+        },
+        {
+          "view": "pool receipt",
+          "px": 0
+        },
+        {
+          "view": "rotation",
+          "px": 0
+        },
+        {
+          "view": "studio",
+          "px": 0
+        },
+        {
+          "view": "sources",
+          "px": 0
+        }
+      ],
+      "errors": [],
+      "externalRequests": [],
+      "flows": [
+        "age drill-down, real threshold crossing, DBC right censor, peak, invalid export guard",
+        "sector sources, both metrics, denominator ledger, weekly citations, three clipboard formats",
+        "SVG, 1600×900 PNG and standalone iframe from both chart types opened; Markdown, text, JSON and CSV read back",
+        "root sources, optional credential controls, invalid address rejection and restore"
+      ],
+      "exports": [
+        {
+          "action": "save-md",
+          "bytes": 148676,
+          "sha256": "d97e4a2b9f18d0dd34fe76c8d62ff3ee202530745e41adf2148972b9515291ac"
+        },
+        {
+          "action": "save-txt",
+          "bytes": 130371,
+          "sha256": "3b75ebc50a2b61e2a0e7dbf8b066cb50e7c111e0a4180e997986baef6dbd2828"
+        },
+        {
+          "action": "svg",
+          "bytes": 5840,
+          "sha256": "bd84110a7df38652c4cbc3183ffbfbfb46c7f4e1a338e652371b0e684d332c0b"
+        },
+        {
+          "action": "png",
+          "bytes": 148310,
+          "sha256": "4f8038166b90be5ae2b4ea63b06a59080bacc743aca00d34105b782a354a2732"
+        },
+        {
+          "action": "html",
+          "bytes": 9521,
+          "sha256": "36e84fbf8469a141d121626f6415823ba2d536389ab50295f906d81b70b43f85"
+        },
+        {
+          "action": "svg",
+          "bytes": 4821,
+          "sha256": "7eadc008243bf1852875e1e5f53ba6e627d95a7d025b7d8b854bcb9e5a55ab69"
+        },
+        {
+          "action": "png",
+          "bytes": 160142,
+          "sha256": "d4719bb8b2fa47742343b3075468c1959624b9298f00ff93296bd0bf5a467b05"
+        },
+        {
+          "action": "html",
+          "bytes": 8236,
+          "sha256": "ff9fc98045520474e8974af84ccef5e738b759435c8cd0b387784d1265c88112"
+        },
+        {
+          "action": "json",
+          "bytes": 1010836,
+          "sha256": "9a1cc6cc1baa350b8fb5c593b39ba8d762f46ab4737cc1ac863b2b331a6036c9"
+        },
+        {
+          "action": "csv",
+          "bytes": 1444834,
+          "sha256": "4ab7e1a423390d4306b106392cb1953167ca998a3e6b4cd1efe624cbacf7b9b2"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "01-survival.png",
+      "width": 1440,
+      "height": 988,
+      "textCrossingsAtBottom": 0,
+      "sha256": "b8353d78b615a06256e5b80afa972b018b1f9e574101f3580e2bb313ffdf0505"
+    },
+    {
+      "name": "02-rotation.png",
+      "width": 1440,
+      "height": 875,
+      "textCrossingsAtBottom": 0,
+      "sha256": "65b8cc7fe6fa19824c25a43ff69338e23f5ef97402bb848c2311e18d4ba974f8"
+    },
+    {
+      "name": "03-card-studio.png",
+      "width": 1440,
+      "height": 928,
+      "textCrossingsAtBottom": 0,
+      "sha256": "d1cd3c8ab0f670155dc62e9e114c15ef2c94ea2c451ec7dc58b3e8ab84905b47"
+    }
+  ],
+  "chromium": "147.0.7727.15"
+}

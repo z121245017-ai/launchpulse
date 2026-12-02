@@ -1,0 +1,1066 @@
+{
+  "aged-damm-30": {
+    "bytes": 47123,
+    "file": "raw/aged-damm-30.json",
+    "retrieved_at_utc": "2026-12-02T09:41:45+00:00",
+    "sha256": "cd4353e20ca82b6cbcc8cf47512b8daca5ebc225d0486f4b0cd51cd87dad83b1",
+    "status": 200,
+    "url": "https://damm-v2.datapi.meteora.ag/pools?page=1&page_size=24&sort_by=tvl%3Adesc&filter_by=pool_created_at%3E%3D1793538800000+%26%26+pool_created_at%3C%3D1793599280000"
+  },
+  "aged-damm-7": {
+    "bytes": 48573,
+    "file": "raw/aged-damm-7.json",
+    "retrieved_at_utc": "2026-12-02T09:41:43+00:00",
+    "sha256": "8f54a53f2779ac6ab3f4604bcf8b545098598ac23c5fb5d2ed715203fc41ca2c",
+    "status": 200,
+    "url": "https://damm-v2.datapi.meteora.ag/pools?page=1&page_size=24&sort_by=tvl%3Adesc&filter_by=pool_created_at%3E%3D1795526000000+%26%26+pool_created_at%3C%3D1795586480000"
+  },
+  "aged-dlmm-30": {
+    "bytes": 39145,
+    "file": "raw/aged-dlmm-30.json",
+    "retrieved_at_utc": "2026-12-02T09:41:43+00:00",
+    "sha256": "07f9e0089f12b71d1d00620bed04cb5fcf0bf0a339f32a2c71283d73f272ca11",
+    "status": 200,
+    "url": "https://dlmm.datapi.meteora.ag/pools?page=1&page_size=24&sort_by=tvl%3Adesc&filter_by=pool_created_at%3E%3D1793538800000+%26%26+pool_created_at%3C%3D1793599280000"
+  },
+  "aged-dlmm-7": {
+    "bytes": 41918,
+    "file": "raw/aged-dlmm-7.json",
+    "retrieved_at_utc": "2026-12-02T09:41:42+00:00",
+    "sha256": "21018bfdbd7ba6a0bcc1129fda7b5f768cd16231ed206f2aae7d278a0ba601a7",
+    "status": 200,
+    "url": "https://dlmm.datapi.meteora.ag/pools?page=1&page_size=24&sort_by=tvl%3Adesc&filter_by=pool_created_at%3E%3D1795526000000+%26%26+pool_created_at%3C%3D1795586480000"
+  },
+  "bars-2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub": {
+    "bytes": 605,
+    "file": "raw/bars-2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub.json",
+    "retrieved_at_utc": "2026-12-02T09:52:02+00:00",
+    "sha256": "e9d33cfd16f02f7573111be5fced76159516b43c1d989cafbda35f3560f788a4",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf": {
+    "bytes": 754,
+    "file": "raw/bars-2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf.json",
+    "retrieved_at_utc": "2026-12-02T09:45:56+00:00",
+    "sha256": "18c521bc4f43f8b01b4c425fe85dd1a56058df9140c679dbf9c24b485688088a",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2ubbtHUHAP2oQd9619SKz3nQCFXWSfLQYn4MoPNYQZJf/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-2xaqj16kC9vT8JuCD4FKaqduvtDgrcAcEHn4Mz3E7Bwq": {
+    "bytes": 4111,
+    "file": "raw/bars-2xaqj16kC9vT8JuCD4FKaqduvtDgrcAcEHn4Mz3E7Bwq.json",
+    "retrieved_at_utc": "2026-12-02T09:51:50+00:00",
+    "sha256": "54393013e5673cc50cc8aea10beec687659105d1e71e91ddcff436b1cac6dcb1",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2xaqj16kC9vT8JuCD4FKaqduvtDgrcAcEHn4Mz3E7Bwq/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-38mmZP7Dc8rRRGU7pupxqGkw55Fz8G8fZULwKrU45Bi9": {
+    "bytes": 523,
+    "file": "raw/bars-38mmZP7Dc8rRRGU7pupxqGkw55Fz8G8fZULwKrU45Bi9.json",
+    "retrieved_at_utc": "2026-12-02T09:47:21+00:00",
+    "sha256": "36670521ced5001b81afe4d46f645c3b3f2cd5589df3bcd4460fc1ce20a3ba4e",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/38mmZP7Dc8rRRGU7pupxqGkw55Fz8G8fZULwKrU45Bi9/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF": {
+    "bytes": 10722,
+    "file": "raw/bars-3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF.json",
+    "retrieved_at_utc": "2026-12-02T09:53:16+00:00",
+    "sha256": "1763da93a19ae3d145b61af1d82c14ce6c21e43d164349582e0f61e5aabc6b2e",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt": {
+    "bytes": 597,
+    "file": "raw/bars-3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt.json",
+    "retrieved_at_utc": "2026-12-02T09:53:40+00:00",
+    "sha256": "0c266499c302cd7aa34d20e012d7ea0f44bc1fef7f44b74717010affc1b90ac2",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-4tdiWAfestHKtTSyaaaS3smVyC994a5xyqH47RXvyupz": {
+    "bytes": 4947,
+    "file": "raw/bars-4tdiWAfestHKtTSyaaaS3smVyC994a5xyqH47RXvyupz.json",
+    "retrieved_at_utc": "2026-12-02T09:47:58+00:00",
+    "sha256": "fe46d96497c0a4c6fef83091683af471b7ea5761b8eec205f9fc0775a36fe522",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4tdiWAfestHKtTSyaaaS3smVyC994a5xyqH47RXvyupz/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1": {
+    "bytes": 1748,
+    "file": "raw/bars-4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1.json",
+    "retrieved_at_utc": "2026-12-02T09:51:13+00:00",
+    "sha256": "d1be8280b0c0813afab9cd239992d9e1cf89e9e791964dfdf1a92b640924958a",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX": {
+    "bytes": 638,
+    "file": "raw/bars-4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX.json",
+    "retrieved_at_utc": "2026-12-02T09:45:19+00:00",
+    "sha256": "6a5622b6451d611d74fcb6bb60db8f5aa10400fdaed017f905c1166da7813d0c",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-56QW1m7pe5TdbEg9hTqmCB943LT3PSauVyBdnX4UACXH": {
+    "bytes": 2386,
+    "file": "raw/bars-56QW1m7pe5TdbEg9hTqmCB943LT3PSauVyBdnX4UACXH.json",
+    "retrieved_at_utc": "2026-12-02T09:55:30+00:00",
+    "sha256": "879d06ab435cb3d769d67652579e283e4f78bee9a3ec8a919f871bc337203f44",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/56QW1m7pe5TdbEg9hTqmCB943LT3PSauVyBdnX4UACXH/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": {
+    "bytes": 6260,
+    "file": "raw/bars-58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe.json",
+    "retrieved_at_utc": "2026-12-02T09:55:18+00:00",
+    "sha256": "bd0d57ac3e9390eff7d081644e65aa7c2f7083ed609cc28bb0c0bb8534e3c4cc",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2": {
+    "bytes": 10694,
+    "file": "raw/bars-58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2.json",
+    "retrieved_at_utc": "2026-12-02T09:54:04+00:00",
+    "sha256": "6c6a2c7392b7b5c40b864c60e494dbeb7cad69afc291565198a4533308e33d54",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-59NUCPoY69KRHmNVsJCH6aTun3DwQ5q6sAS4M3pyyUbo": {
+    "bytes": 1190,
+    "file": "raw/bars-59NUCPoY69KRHmNVsJCH6aTun3DwQ5q6sAS4M3pyyUbo.json",
+    "retrieved_at_utc": "2026-12-02T09:50:12+00:00",
+    "sha256": "c3247f4bb0f8b4441714455846163521e9d5edf673b3d145a41ff52cc09f61a0",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/59NUCPoY69KRHmNVsJCH6aTun3DwQ5q6sAS4M3pyyUbo/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz": {
+    "bytes": 6941,
+    "file": "raw/bars-5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz.json",
+    "retrieved_at_utc": "2026-12-02T09:55:05+00:00",
+    "sha256": "e12a63a9f0215662fea234ee38ed736380bba7f12e9229178625ba622251c6c8",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm": {
+    "bytes": 514,
+    "file": "raw/bars-5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm.json",
+    "retrieved_at_utc": "2026-12-02T09:44:06+00:00",
+    "sha256": "9ccd0c1309d30b8c5af6474c6329b41910a76dc975e7b444c02a0f6e2768de05",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5ayUtxMZkWNc4zsFJRKteX8A6UdrzMpcFfUDY5UsGDjm/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s": {
+    "bytes": 508,
+    "file": "raw/bars-5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s.json",
+    "retrieved_at_utc": "2026-12-02T09:46:21+00:00",
+    "sha256": "42a05b0ce86d7364b4651e0dc390542c6cab6ca4583964f6c8505a62d9df70ff",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5eMJFok1W8ENwfEL4FrZZiP9BXhTBEHrFAgFCAWhwq2s/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-5uShBrn7Gy19cHyNist6hf3LxAzrWVKNSfgVCAqKwGmZ": {
+    "bytes": 2440,
+    "file": "raw/bars-5uShBrn7Gy19cHyNist6hf3LxAzrWVKNSfgVCAqKwGmZ.json",
+    "retrieved_at_utc": "2026-12-02T09:48:59+00:00",
+    "sha256": "5e0549edb0f53115983ed8c79f750b8d14429c17dd730a19543365c62ce16dac",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5uShBrn7Gy19cHyNist6hf3LxAzrWVKNSfgVCAqKwGmZ/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-5xiN3RSFobMLk7azNp7cZa11GtdizmuPhAbt26UwevT2": {
+    "bytes": 896,
+    "file": "raw/bars-5xiN3RSFobMLk7azNp7cZa11GtdizmuPhAbt26UwevT2.json",
+    "retrieved_at_utc": "2026-12-02T09:51:01+00:00",
+    "sha256": "ed12627a227dd46fee98391d81e2febfc4e4f041b1bda922d99f1d3da7df6db6",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5xiN3RSFobMLk7azNp7cZa11GtdizmuPhAbt26UwevT2/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-68Ka3RZUo82FPA3MRRKUH2dF8hospwd98Gn1aGfTfnFo": {
+    "bytes": 1730,
+    "file": "raw/bars-68Ka3RZUo82FPA3MRRKUH2dF8hospwd98Gn1aGfTfnFo.json",
+    "retrieved_at_utc": "2026-12-02T09:53:03+00:00",
+    "sha256": "f51fbf988dffc9e87ac25a1c3b07af20681f97396e314cd2266efc905b794cee",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/68Ka3RZUo82FPA3MRRKUH2dF8hospwd98Gn1aGfTfnFo/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-6bYRiDPHX1ouhkzU1RxCZfnA44XZ32mfTguV2PSwY6kr": {
+    "bytes": 1320,
+    "file": "raw/bars-6bYRiDPHX1ouhkzU1RxCZfnA44XZ32mfTguV2PSwY6kr.json",
+    "retrieved_at_utc": "2026-12-02T09:49:48+00:00",
+    "sha256": "8a935052a7950002e298931dda9b90739f5e807af2e4867ea2360e1868aa5ff5",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6bYRiDPHX1ouhkzU1RxCZfnA44XZ32mfTguV2PSwY6kr/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H": {
+    "bytes": 2725,
+    "file": "raw/bars-7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H.json",
+    "retrieved_at_utc": "2026-12-02T09:51:38+00:00",
+    "sha256": "463e3843e38ae93447b71943905c9e5ad1d3f085ce5ddfbba1ce91ef28943990",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-7ZEocfXM5E5KPnLSjYprtXCUhUZGu7kPgCHwdSVtQLtV": {
+    "bytes": 393,
+    "file": "raw/bars-7ZEocfXM5E5KPnLSjYprtXCUhUZGu7kPgCHwdSVtQLtV.json",
+    "retrieved_at_utc": "2026-12-02T09:47:34+00:00",
+    "sha256": "7fbb53ddd96616ac5e1cf1f63bbf3c3647fef8f729de5d6aeb983a5c9a59cc79",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/7ZEocfXM5E5KPnLSjYprtXCUhUZGu7kPgCHwdSVtQLtV/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P": {
+    "bytes": 1686,
+    "file": "raw/bars-7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P.json",
+    "retrieved_at_utc": "2026-12-02T09:49:11+00:00",
+    "sha256": "e79dd1ce94a28914053470621b7746dedb1b7ccefffc1b8f57a318713237839d",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d": {
+    "bytes": 10716,
+    "file": "raw/bars-83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d.json",
+    "retrieved_at_utc": "2026-12-02T09:56:06+00:00",
+    "sha256": "4bd247480b87b214d8d9217efdbe1aae523c2c8c74d80983c4407b53aff1e759",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL": {
+    "bytes": 870,
+    "file": "raw/bars-8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL.json",
+    "retrieved_at_utc": "2026-12-02T09:46:45+00:00",
+    "sha256": "d32e1161712ada57b36bf4524e9e6b45e42a3e7b952355a693e8f0f9ae337aae",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8GhU9seoX3SkwthDMDz9gLnR8tasbsZjfYcMfXZtyUyL/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ": {
+    "bytes": 4679,
+    "file": "raw/bars-8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ.json",
+    "retrieved_at_utc": "2026-12-02T09:50:49+00:00",
+    "sha256": "68f56046c9a5fe30fcf15ca1af3dbc9134477e06d0deec75876cf1c71caaa43b",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-8W4qk5sGUpMkj76trXzhExtrjkkrUVWygcMkKWWZyHdj": {
+    "bytes": 1351,
+    "file": "raw/bars-8W4qk5sGUpMkj76trXzhExtrjkkrUVWygcMkKWWZyHdj.json",
+    "retrieved_at_utc": "2026-12-02T09:46:57+00:00",
+    "sha256": "81ce14c7543a37a16d4e5f32f0ada1fd82737411f15bffc1038b568bbe50d810",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8W4qk5sGUpMkj76trXzhExtrjkkrUVWygcMkKWWZyHdj/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-8h1LnkH6YfnnfZrTyfGks7v3uJ4u6q1K7eGjERikU9wh": {
+    "bytes": 2606,
+    "file": "raw/bars-8h1LnkH6YfnnfZrTyfGks7v3uJ4u6q1K7eGjERikU9wh.json",
+    "retrieved_at_utc": "2026-12-02T09:50:00+00:00",
+    "sha256": "73b4637f8b7f752905db22be9e2ef47231a307747809987d7b8c34d2c6567765",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8h1LnkH6YfnnfZrTyfGks7v3uJ4u6q1K7eGjERikU9wh/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj": {
+    "bytes": 10677,
+    "file": "raw/bars-8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj.json",
+    "retrieved_at_utc": "2026-12-02T09:52:51+00:00",
+    "sha256": "4b69c51937633a0e681d5a2af654fa293896640e21d8cb7712189d8bff56a113",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-A6QXgEzur1jrzQJs9s2ndRBHEHtDSqJz3Qz9DYEZfTyX": {
+    "bytes": 975,
+    "file": "raw/bars-A6QXgEzur1jrzQJs9s2ndRBHEHtDSqJz3Qz9DYEZfTyX.json",
+    "retrieved_at_utc": "2026-12-02T09:50:37+00:00",
+    "sha256": "575d03e20c50aea6476519d09d5f0760fae6324ac12aa0ede4e0d6fd875240f0",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/A6QXgEzur1jrzQJs9s2ndRBHEHtDSqJz3Qz9DYEZfTyX/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-A6n323D8RGWGbQexAaH9v6kizZpx8vXnUMTsMMu1UFqg": {
+    "bytes": 3963,
+    "file": "raw/bars-A6n323D8RGWGbQexAaH9v6kizZpx8vXnUMTsMMu1UFqg.json",
+    "retrieved_at_utc": "2026-12-02T09:52:14+00:00",
+    "sha256": "379f0bd04b78f8728891a4e87808ff22cf6da1a0fe01b2fe393238d7c4c21763",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/A6n323D8RGWGbQexAaH9v6kizZpx8vXnUMTsMMu1UFqg/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw": {
+    "bytes": 12235,
+    "file": "raw/bars-AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw.json",
+    "retrieved_at_utc": "2026-12-02T09:54:53+00:00",
+    "sha256": "c2cd3dd0f8415b2cc237a63a7c51c756ec31e9f2c8bded90e91724f196e9a2dc",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-B9tz2whM54h5V4crRNRwEopJnmSHC5X1rirpVXdShcJT": {
+    "bytes": 704,
+    "file": "raw/bars-B9tz2whM54h5V4crRNRwEopJnmSHC5X1rirpVXdShcJT.json",
+    "retrieved_at_utc": "2026-12-02T09:49:36+00:00",
+    "sha256": "d19a5bdc38c22a2f4fbd27f57a0c0453c5515a6d589a4af7f681aaa2b77a7d9d",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/B9tz2whM54h5V4crRNRwEopJnmSHC5X1rirpVXdShcJT/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-BChBmdMfptauRxW2KG6oTLSd7jpbJMfQoghKxvoD8t1J": {
+    "bytes": 381,
+    "file": "raw/bars-BChBmdMfptauRxW2KG6oTLSd7jpbJMfQoghKxvoD8t1J.json",
+    "retrieved_at_utc": "2026-12-02T09:51:26+00:00",
+    "sha256": "52914733296deb5ec15010f046fd92ccc1887d3548939c3781f16c0447f5bb6d",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/BChBmdMfptauRxW2KG6oTLSd7jpbJMfQoghKxvoD8t1J/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV": {
+    "bytes": 5046,
+    "file": "raw/bars-BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV.json",
+    "retrieved_at_utc": "2026-12-02T09:48:22+00:00",
+    "sha256": "00f64bd3f837114ba578fb1b3b37e76a66f2821358fb31024253af021390f564",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers": {
+    "bytes": 846,
+    "file": "raw/bars-Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers.json",
+    "retrieved_at_utc": "2026-12-02T09:50:24+00:00",
+    "sha256": "111652cc8a6ef4a515fc5c0d36cd81d0bdf340729b0549cac386920644ad3faa",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": {
+    "bytes": 10748,
+    "file": "raw/bars-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE.json",
+    "retrieved_at_utc": "2026-12-02T09:56:19+00:00",
+    "sha256": "7791f4634fff51b85e867baf201b31e7c21ae3b107064179e197774bfaa93d27",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF": {
+    "bytes": 599,
+    "file": "raw/bars-E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF.json",
+    "retrieved_at_utc": "2026-12-02T09:54:41+00:00",
+    "sha256": "a6f694b6162b0cd1011c9b8a66a59db6e8063de13c0cfd74fba4cfa86461541a",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-EKiRQmpX1Rdbcr8rpAX7R7aEPbeteXPQfKqtEp2y6btx": {
+    "bytes": 1974,
+    "file": "raw/bars-EKiRQmpX1Rdbcr8rpAX7R7aEPbeteXPQfKqtEp2y6btx.json",
+    "retrieved_at_utc": "2026-12-02T09:49:24+00:00",
+    "sha256": "c0a4610833bd6a6d698e4550f4d325e57d728c85c1b618c752d01e276028e579",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/EKiRQmpX1Rdbcr8rpAX7R7aEPbeteXPQfKqtEp2y6btx/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-EyweEHgfFUdkBcdWgAug7rCspnWvCma9bKG2n4iUP77i": {
+    "bytes": 1367,
+    "file": "raw/bars-EyweEHgfFUdkBcdWgAug7rCspnWvCma9bKG2n4iUP77i.json",
+    "retrieved_at_utc": "2026-12-02T09:53:28+00:00",
+    "sha256": "c02ca0e210bfd0047217467bc2c7c408b05ae8d0f578e1fb9ab175b54b70ab8a",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/EyweEHgfFUdkBcdWgAug7rCspnWvCma9bKG2n4iUP77i/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt": {
+    "bytes": 1748,
+    "file": "raw/bars-FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt.json",
+    "retrieved_at_utc": "2026-12-02T09:48:47+00:00",
+    "sha256": "c54cee3520dd7d01ba440d2e08b8dcb4ef2ea37ac34cccac9d1da2fcd88b8104",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": {
+    "bytes": 6914,
+    "file": "raw/bars-Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr.json",
+    "retrieved_at_utc": "2026-12-02T09:43:17+00:00",
+    "sha256": "99e791900aeb17baebe09d357a7b6600dd4c69d867f6c822ebfcaa60d3cc5bd3",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-FkrquuXKw6TCTEkouFp95hjBpUzwrpG4RkiAVgThZz42": {
+    "bytes": 1693,
+    "file": "raw/bars-FkrquuXKw6TCTEkouFp95hjBpUzwrpG4RkiAVgThZz42.json",
+    "retrieved_at_utc": "2026-12-02T09:48:10+00:00",
+    "sha256": "cb41e5016009bfd6ff3e4b157f405f7e647ca63d64adc8c63f7d24b62165c7bd",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FkrquuXKw6TCTEkouFp95hjBpUzwrpG4RkiAVgThZz42/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-FrSXyEUcvaTzTPVtNgcTM5rMu1nbUMN4x364NXv5Ayj9": {
+    "bytes": 511,
+    "file": "raw/bars-FrSXyEUcvaTzTPVtNgcTM5rMu1nbUMN4x364NXv5Ayj9.json",
+    "retrieved_at_utc": "2026-12-02T09:52:39+00:00",
+    "sha256": "0bcaa69d9128cce9aae7a0daa51ef9933d439e67aac4c3276aa8f2512879ed62",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FrSXyEUcvaTzTPVtNgcTM5rMu1nbUMN4x364NXv5Ayj9/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-GAUkBpXUqv28tGLwCvgs2KBdQ25Nhgb17V3CjVcNVbnT": {
+    "bytes": 653,
+    "file": "raw/bars-GAUkBpXUqv28tGLwCvgs2KBdQ25Nhgb17V3CjVcNVbnT.json",
+    "retrieved_at_utc": "2026-12-02T09:46:33+00:00",
+    "sha256": "8c991975a63cadaad95fe22994824ccae2584de640f0887c434ae9ce0f1668ef",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GAUkBpXUqv28tGLwCvgs2KBdQ25Nhgb17V3CjVcNVbnT/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-GDsdpaFFS62aMdgpq9ZisiJMGhUkc5pNgzkdMai75ZtL": {
+    "bytes": 748,
+    "file": "raw/bars-GDsdpaFFS62aMdgpq9ZisiJMGhUkc5pNgzkdMai75ZtL.json",
+    "retrieved_at_utc": "2026-12-02T09:48:35+00:00",
+    "sha256": "7899647316d11cdc01c278e24fd37b8b3c42332ee86796e1fdff7bdd8534064f",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GDsdpaFFS62aMdgpq9ZisiJMGhUkc5pNgzkdMai75ZtL/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-GixbK8JRNCqtq7HrTLAjbrPVJTkdtgfP2zpNeJeDFqm3": {
+    "bytes": 514,
+    "file": "raw/bars-GixbK8JRNCqtq7HrTLAjbrPVJTkdtgfP2zpNeJeDFqm3.json",
+    "retrieved_at_utc": "2026-12-02T09:47:46+00:00",
+    "sha256": "e119d643d8452a47243b114168984234b976124e5ac4c14e395db95ac21a01cf",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GixbK8JRNCqtq7HrTLAjbrPVJTkdtgfP2zpNeJeDFqm3/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD": {
+    "bytes": 12615,
+    "file": "raw/bars-Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD.json",
+    "retrieved_at_utc": "2026-12-02T09:53:52+00:00",
+    "sha256": "fc0d6a36638d1223d64ad95c0442992eed3d2938141e735ef8485d0adf5146a5",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ": {
+    "bytes": 11929,
+    "file": "raw/bars-HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ.json",
+    "retrieved_at_utc": "2026-12-02T09:54:28+00:00",
+    "sha256": "0c0bc908bf7771b6cd809055ef3ec57521e1a57b7840cfe57dde162b1f5c664a",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-HUsqjTupNDPMaqR8X1Yv92P2ctGREeBywhvvKgEmPy62": {
+    "bytes": 1127,
+    "file": "raw/bars-HUsqjTupNDPMaqR8X1Yv92P2ctGREeBywhvvKgEmPy62.json",
+    "retrieved_at_utc": "2026-12-02T09:45:44+00:00",
+    "sha256": "9d9cc7a53f1b883adbf49d9e39c4449d385d58f62aabcf1a43872a69829057b6",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/HUsqjTupNDPMaqR8X1Yv92P2ctGREeBywhvvKgEmPy62/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-HXBczKPb7j6c4qh1cr5LnqLLuCUbqsvZeWqYjZL9Jwcy": {
+    "bytes": 10744,
+    "file": "raw/bars-HXBczKPb7j6c4qh1cr5LnqLLuCUbqsvZeWqYjZL9Jwcy.json",
+    "retrieved_at_utc": "2026-12-02T09:55:54+00:00",
+    "sha256": "334cc4df60950d9fb383506841e913fe33cbf118989fe55ec4010186ba425c75",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/HXBczKPb7j6c4qh1cr5LnqLLuCUbqsvZeWqYjZL9Jwcy/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-J7mEHdBtAKGUsfiGnk3bL9cRVxqqcqx4HTxXb4wNnrsk": {
+    "bytes": 1751,
+    "file": "raw/bars-J7mEHdBtAKGUsfiGnk3bL9cRVxqqcqx4HTxXb4wNnrsk.json",
+    "retrieved_at_utc": "2026-12-02T09:55:42+00:00",
+    "sha256": "da23fea211aaee0f062cbf751adc492be1139f07b8a9d67880817eaceb18d897",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/J7mEHdBtAKGUsfiGnk3bL9cRVxqqcqx4HTxXb4wNnrsk/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-J8ErLKH9P2LyeAvGgRhHf9NrQb4wvePew5Lx3i2A6hAi": {
+    "bytes": 393,
+    "file": "raw/bars-J8ErLKH9P2LyeAvGgRhHf9NrQb4wvePew5Lx3i2A6hAi.json",
+    "retrieved_at_utc": "2026-12-02T09:47:09+00:00",
+    "sha256": "1fa25e2eb8f951046da2af1faa09eeee8b843388792db0ab9b3d536bad828d67",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/J8ErLKH9P2LyeAvGgRhHf9NrQb4wvePew5Lx3i2A6hAi/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
+    "bytes": 11405,
+    "file": "raw/bars-Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp.json",
+    "retrieved_at_utc": "2026-12-02T09:54:16+00:00",
+    "sha256": "7bedc1e66a8f934ca74889e8323107a21c47fc5b2fd66b27312cea114fd97420",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-pDS9Gm5dqWtzBpcXUKKJUVDAxPQxMp31sdT2G9ZprhE": {
+    "bytes": 1098,
+    "file": "raw/bars-pDS9Gm5dqWtzBpcXUKKJUVDAxPQxMp31sdT2G9ZprhE.json",
+    "retrieved_at_utc": "2026-12-02T09:46:08+00:00",
+    "sha256": "c32141f9d7cb9dd98e85ef175a39be9a3f79ad024113ae32c50e412a65b41e77",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/pDS9Gm5dqWtzBpcXUKKJUVDAxPQxMp31sdT2G9ZprhE/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-yuDHZsExbHhiTuZaZ5mfSogrDr29fxZquQL8PZrzqSd": {
+    "bytes": 503,
+    "file": "raw/bars-yuDHZsExbHhiTuZaZ5mfSogrDr29fxZquQL8PZrzqSd.json",
+    "retrieved_at_utc": "2026-12-02T09:44:43+00:00",
+    "sha256": "bf1be2da8effbb864257ceb7226e6ff0fc0a1189eae7970091d49d5c8547cf8c",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/yuDHZsExbHhiTuZaZ5mfSogrDr29fxZquQL8PZrzqSd/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "bars-zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ": {
+    "bytes": 11675,
+    "file": "raw/bars-zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ.json",
+    "retrieved_at_utc": "2026-12-02T09:52:27+00:00",
+    "sha256": "2b319486efa7fec9ecbed00e8e6f743b14fa6b933db437007cf9480ae13c0a0e",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "categories": {
+    "bytes": 357690,
+    "file": "raw/categories.json",
+    "retrieved_at_utc": "2026-12-02T09:37:20+00:00",
+    "sha256": "e3b70c27ceed3d2d2c96a03e1f571be5e7845dc22b092910bd059e5e7ff5a6d6",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/categories"
+  },
+  "coin-platforms": {
+    "bytes": 3847023,
+    "file": "raw/coin-platforms.json",
+    "retrieved_at_utc": "2026-12-02T09:37:25+00:00",
+    "sha256": "730ea6e4589ccc1d9feb452ca9f4368f0cd1146dd8e28e4832ede17683271319",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/list?include_platform=true"
+  },
+  "dexes": {
+    "bytes": 2872,
+    "file": "raw/dexes.json",
+    "retrieved_at_utc": "2026-12-02T09:37:20+00:00",
+    "sha256": "16e8a3dfb1fceb4d922e0a3bfeaba869533ea0ea2b7eacabed350ac2be088cdb",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes?page=1"
+  },
+  "history-aave": {
+    "bytes": 19959,
+    "file": "raw/history-aave.json",
+    "retrieved_at_utc": "2026-12-02T09:43:03+00:00",
+    "sha256": "b414873a0fa921382183b170d31f05777d5dae13009abb97a60d6539c57065f3",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/aave/market_chart?vs_currency=usd&days=8"
+  },
+  "history-anthropic-prestocks-2": {
+    "bytes": 19916,
+    "file": "raw/history-anthropic-prestocks-2.json",
+    "retrieved_at_utc": "2026-12-02T09:45:04+00:00",
+    "sha256": "34dba789f0c0ccc5f35175378e4b49848e8a8fcce5faf58a4cc80c36bf78ab1b",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/anthropic-prestocks-2/market_chart?vs_currency=usd&days=8"
+  },
+  "history-bonk": {
+    "bytes": 20833,
+    "file": "raw/history-bonk.json",
+    "retrieved_at_utc": "2026-12-02T09:44:48+00:00",
+    "sha256": "d6ca734328ee4b09b4e94c5d8bf8de36960dbf9a70ae7d4ffed13733ea83ad97",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=8"
+  },
+  "history-catwifhat-2": {
+    "bytes": 20884,
+    "file": "raw/history-catwifhat-2.json",
+    "retrieved_at_utc": "2026-12-02T09:44:58+00:00",
+    "sha256": "d0bb6341c6526149fb4cc59aa5204360d08737a313794f607283b075e56a2e71",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/catwifhat-2/market_chart?vs_currency=usd&days=8"
+  },
+  "history-chainlink": {
+    "bytes": 19802,
+    "file": "raw/history-chainlink.json",
+    "retrieved_at_utc": "2026-12-02T09:42:48+00:00",
+    "sha256": "779b91a062961fc970439099dda41c08f000588f7bbf4127e543b83e65476cfd",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/chainlink/market_chart?vs_currency=usd&days=8"
+  },
+  "history-cortex-2": {
+    "bytes": 49,
+    "file": "raw/history-cortex-2.json",
+    "retrieved_at_utc": "2026-12-02T09:41:13+00:00",
+    "sha256": "04fa5e338da8ad959ba5787a82acd2d12d024f385c055c6e69bfc1c6631f731f",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/cortex-2/market_chart?vs_currency=usd&days=8"
+  },
+  "history-ethena": {
+    "bytes": 20322,
+    "file": "raw/history-ethena.json",
+    "retrieved_at_utc": "2026-12-02T09:43:08+00:00",
+    "sha256": "6c2573f8934538ff17e538716f79e0099c5d3e582f14e5d981f441a9b995b0b8",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/ethena/market_chart?vs_currency=usd&days=8"
+  },
+  "history-grass": {
+    "bytes": 20232,
+    "file": "raw/history-grass.json",
+    "retrieved_at_utc": "2026-12-02T09:40:57+00:00",
+    "sha256": "f15ab786f97d8c4b4391b86d568bdd2e74716eeb705a969320d71e69d83546de",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/grass/market_chart?vs_currency=usd&days=8"
+  },
+  "history-hashnote-usyc": {
+    "bytes": 16845,
+    "file": "raw/history-hashnote-usyc.json",
+    "retrieved_at_utc": "2026-12-02T09:42:58+00:00",
+    "sha256": "b2a708f4663489dd496bae92268de3d816d3f6a6a78a22ab906d890e1882a8d6",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/hashnote-usyc/market_chart?vs_currency=usd&days=8"
+  },
+  "history-holoworld": {
+    "bytes": 20197,
+    "file": "raw/history-holoworld.json",
+    "retrieved_at_utc": "2026-12-02T09:41:07+00:00",
+    "sha256": "3268fcd41b472931b50c5d597cba2c5dbea1f8fac89a66d6e9787456fb88ae6c",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/holoworld/market_chart?vs_currency=usd&days=8"
+  },
+  "history-official-trump": {
+    "bytes": 20085,
+    "file": "raw/history-official-trump.json",
+    "retrieved_at_utc": "2026-12-02T09:44:43+00:00",
+    "sha256": "88257549658e81ef8ac139e3fe94b8fbb6d53753cd936aae0ca8a5c21678021d",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/official-trump/market_chart?vs_currency=usd&days=8"
+  },
+  "history-ondo-us-dollar-yield": {
+    "bytes": 20010,
+    "file": "raw/history-ondo-us-dollar-yield.json",
+    "retrieved_at_utc": "2026-12-02T09:42:53+00:00",
+    "sha256": "b4c273bfc5c672b96f23e429d3e43240f150fbac000dfe56d10730e74f786a58",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/ondo-us-dollar-yield/market_chart?vs_currency=usd&days=8"
+  },
+  "history-pudgy-penguins": {
+    "bytes": 20444,
+    "file": "raw/history-pudgy-penguins.json",
+    "retrieved_at_utc": "2026-12-02T09:43:13+00:00",
+    "sha256": "da591185ada147ff092d19ff0556846acd13bdcf1fd7ca6550c3c7dd6c4bf309",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/pudgy-penguins/market_chart?vs_currency=usd&days=8"
+  },
+  "history-render-token": {
+    "bytes": 19928,
+    "file": "raw/history-render-token.json",
+    "retrieved_at_utc": "2026-12-02T09:40:53+00:00",
+    "sha256": "b37344a715e61af26af42126c56732b2923076ab81a1c0d3787cfd57f462fa7c",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=usd&days=8"
+  },
+  "history-tina": {
+    "bytes": 20533,
+    "file": "raw/history-tina.json",
+    "retrieved_at_utc": "2026-12-02T09:44:53+00:00",
+    "sha256": "6e9def02e9148344e22c3e139318f59e5550f26ce945ee521a8c11cf6dbe07f2",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/tina/market_chart?vs_currency=usd&days=8"
+  },
+  "history-virtual-protocol": {
+    "bytes": 20249,
+    "file": "raw/history-virtual-protocol.json",
+    "retrieved_at_utc": "2026-12-02T09:41:03+00:00",
+    "sha256": "4066a0b164a59eb9ad8970464f6dd8b1ec0d61adf312729072d82fd2e155feaa",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/virtual-protocol/market_chart?vs_currency=usd&days=8"
+  },
+  "history-zebec-network": {
+    "bytes": 20579,
+    "file": "raw/history-zebec-network.json",
+    "retrieved_at_utc": "2026-12-02T09:41:18+00:00",
+    "sha256": "e87f75320dd5af35bf1ec5fc8dfd824813a31ec9de8cc8ede31c65eb6e9f898a",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/zebec-network/market_chart?vs_currency=usd&days=8"
+  },
+  "leader-catwifhat-2": {
+    "bytes": 30804,
+    "file": "raw/leader-catwifhat-2.json",
+    "retrieved_at_utc": "2026-12-02T09:45:07+00:00",
+    "sha256": "466ae65329a20ebd764118599ce5f6dbb9187830d0481c17f199cdc4ad39517f",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7atgF8KQo4wJrD5ATGX7t1V2zVvykPJbFfNeVf1icFv1/pools?page=1"
+  },
+  "leader-chainlink": {
+    "bytes": 30566,
+    "file": "raw/leader-chainlink.json",
+    "retrieved_at_utc": "2026-12-02T09:42:29+00:00",
+    "sha256": "c7f225f1b5dd4c5ce5ded5bf5028cf4de2f2cc905919f6367597f165ac0d4015",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L/pools?page=1"
+  },
+  "leader-pudgy-penguins": {
+    "bytes": 31877,
+    "file": "raw/leader-pudgy-penguins.json",
+    "retrieved_at_utc": "2026-12-02T09:43:42+00:00",
+    "sha256": "f63b8b1a4d1102152a1900d3b2566e9136b0828d624970d80946bf848b408801",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv/pools?page=1"
+  },
+  "leader-render-token": {
+    "bytes": 31215,
+    "file": "raw/leader-render-token.json",
+    "retrieved_at_utc": "2026-12-02T09:41:15+00:00",
+    "sha256": "74c2372997092bfb53b4239cea0db998c3f59df84cf4d9659e17f849921b68f0",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof/pools?page=1"
+  },
+  "leader-tina": {
+    "bytes": 11,
+    "file": "raw/leader-tina.json",
+    "retrieved_at_utc": "2026-12-02T09:44:30+00:00",
+    "sha256": "8fe32e407a1038ee38753b70e5374b3a46d6ae9d5f16cd5b73c53abaca8f5ed0",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/BJUP7hZoN8GFunH3ucrdBjuphyz2Ryg1R8pt3D4tm6wZ/pools?page=1"
+  },
+  "leader-virtual-protocol": {
+    "bytes": 31149,
+    "file": "raw/leader-virtual-protocol.json",
+    "retrieved_at_utc": "2026-12-02T09:41:40+00:00",
+    "sha256": "8e9ec02ea12a6e522b673da07fa850d3adcdeca1376e8a7df206bf6929dd8c70",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y/pools?page=1"
+  },
+  "list-meteora-1": {
+    "bytes": 33437,
+    "file": "raw/list-meteora-1.json",
+    "retrieved_at_utc": "2026-12-02T09:38:09+00:00",
+    "sha256": "cf6e7a3cff682b7366e05321a4f79ca3356cec8d734ff5dcd946cf4b38f27d65",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora/pools?page=1"
+  },
+  "list-meteora-2": {
+    "bytes": 33269,
+    "file": "raw/list-meteora-2.json",
+    "retrieved_at_utc": "2026-12-02T09:40:51+00:00",
+    "sha256": "bbf9b3bc127497c563c5421942fd02a2dfa38e74076fbb10013c27a2ec9a0c0c",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora/pools?page=2"
+  },
+  "list-meteora-3": {
+    "bytes": 33004,
+    "file": "raw/list-meteora-3.json",
+    "retrieved_at_utc": "2026-12-02T09:43:29+00:00",
+    "sha256": "000b508db38d2e0ba3b53e72908147cb03bfab425a067cadcce5fca5dcae9d86",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora/pools?page=3"
+  },
+  "list-meteora-dbc-1": {
+    "bytes": 30899,
+    "file": "raw/list-meteora-dbc-1.json",
+    "retrieved_at_utc": "2026-12-02T09:37:49+00:00",
+    "sha256": "e827ec9aa9abd9653f8df8571e0e540aa99ef0454b441fa4cbfab8dcfe45f76b",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora-dbc/pools?page=1"
+  },
+  "list-meteora-dbc-2": {
+    "bytes": 31162,
+    "file": "raw/list-meteora-dbc-2.json",
+    "retrieved_at_utc": "2026-12-02T09:40:38+00:00",
+    "sha256": "734f991a1c21460f1296085b9fc71f5f7697d2a3e04c67b2353d7b59fa05e744",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora-dbc/pools?page=2"
+  },
+  "list-meteora-dbc-3": {
+    "bytes": 31008,
+    "file": "raw/list-meteora-dbc-3.json",
+    "retrieved_at_utc": "2026-12-02T09:42:53+00:00",
+    "sha256": "ef516070ff79cf8df197543edfc637c7984bd802f402870f4bef9f1dce75b1c8",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora-dbc/pools?page=3"
+  },
+  "list-orca-1": {
+    "bytes": 32959,
+    "file": "raw/list-orca-1.json",
+    "retrieved_at_utc": "2026-12-02T09:40:14+00:00",
+    "sha256": "7e326142d23b0ea63e5a183138e215388963fddebd9bb73070942c2d832dabe7",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/orca/pools?page=1"
+  },
+  "list-orca-2": {
+    "bytes": 32720,
+    "file": "raw/list-orca-2.json",
+    "retrieved_at_utc": "2026-12-02T09:41:52+00:00",
+    "sha256": "95a3f7198b6f9b9711eeb3691c60d4c79247edefc6c0fb57586dfcfa5526bf63",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/orca/pools?page=2"
+  },
+  "list-orca-3": {
+    "bytes": 32426,
+    "file": "raw/list-orca-3.json",
+    "retrieved_at_utc": "2026-12-02T09:45:32+00:00",
+    "sha256": "716907b49b3f996a3587cdd2c7557b54b36816d38ae6e1fe0985f798eee24b96",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/orca/pools?page=3"
+  },
+  "list-pumpswap-1": {
+    "bytes": 32855,
+    "file": "raw/list-pumpswap-1.json",
+    "retrieved_at_utc": "2026-12-02T09:37:41+00:00",
+    "sha256": "475aafda036166743e81005c601303f3905cc89134a1baa348b806d9942a11dc",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=1"
+  },
+  "list-pumpswap-2": {
+    "bytes": 32116,
+    "file": "raw/list-pumpswap-2.json",
+    "retrieved_at_utc": "2026-12-02T09:40:26+00:00",
+    "sha256": "b59e176ffed1e82aeef50e71f000924ef080a377658f355cd057df03f8d37065",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=2"
+  },
+  "list-pumpswap-3": {
+    "bytes": 31837,
+    "file": "raw/list-pumpswap-3.json",
+    "retrieved_at_utc": "2026-12-02T09:42:16+00:00",
+    "sha256": "894448f277f43a80a04bf25f6dffad9107672c9be2ca4e6a120b9c5d97beac04",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=3"
+  },
+  "list-raydium-1": {
+    "bytes": 33149,
+    "file": "raw/list-raydium-1.json",
+    "retrieved_at_utc": "2026-12-02T09:40:02+00:00",
+    "sha256": "1e58113ae2c370f673e1b6c13b2eb77e74b7bdb3bb52257a87b6347a528e7cc2",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=1"
+  },
+  "list-raydium-2": {
+    "bytes": 32625,
+    "file": "raw/list-raydium-2.json",
+    "retrieved_at_utc": "2026-12-02T09:41:28+00:00",
+    "sha256": "62de081baf28016b77224db4154eb405ed4f86819c3e4abf4dd61c9aa000fcff",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=2"
+  },
+  "list-raydium-3": {
+    "bytes": 32475,
+    "file": "raw/list-raydium-3.json",
+    "retrieved_at_utc": "2026-12-02T09:44:55+00:00",
+    "sha256": "276229a6ad06262eb980b30dc32eee70ab2d90bd813ea9f7af7d1f38df0234e8",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=3"
+  },
+  "list-raydium-clmm-1": {
+    "bytes": 32936,
+    "file": "raw/list-raydium-clmm-1.json",
+    "retrieved_at_utc": "2026-12-02T09:39:50+00:00",
+    "sha256": "690ac06059e3dbf450d5c95e43314348a6837e53e6c410df51c70f0a09ae0620",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-clmm/pools?page=1"
+  },
+  "list-raydium-clmm-2": {
+    "bytes": 32671,
+    "file": "raw/list-raydium-clmm-2.json",
+    "retrieved_at_utc": "2026-12-02T09:41:03+00:00",
+    "sha256": "27975c25b7b837280b05927522385ca1cad64e80ca37794da53b9e3ddaf15b58",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-clmm/pools?page=2"
+  },
+  "list-raydium-clmm-3": {
+    "bytes": 32317,
+    "file": "raw/list-raydium-clmm-3.json",
+    "retrieved_at_utc": "2026-12-02T09:44:18+00:00",
+    "sha256": "5d0df628004012c9594f5fda0d22fca4eaed2e163a9ac147cdeb1577f11c63a9",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-clmm/pools?page=3"
+  },
+  "market-ai-agents": {
+    "bytes": 417520,
+    "file": "raw/market-ai-agents.json",
+    "retrieved_at_utc": "2026-12-02T09:37:35+00:00",
+    "sha256": "daef428891fb3a7d6cacfdddd5fc9dbc306625022a48a72c6166676d68c6b743",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=ai-agents&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-artificial-intelligence": {
+    "bytes": 422908,
+    "file": "raw/market-artificial-intelligence.json",
+    "retrieved_at_utc": "2026-12-02T09:37:31+00:00",
+    "sha256": "80232c0018b2758a6eeb9d2f61860a89f40813fb7416b64f9608cd3578719042",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=artificial-intelligence&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-decentralized-finance-defi": {
+    "bytes": 414408,
+    "file": "raw/market-decentralized-finance-defi.json",
+    "retrieved_at_utc": "2026-12-02T09:39:15+00:00",
+    "sha256": "35d26fd49bda93f9f26fb01f7b1068f9599153db271781ac6f9d5868ec392b3d",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=decentralized-finance-defi&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-depin": {
+    "bytes": 436379,
+    "file": "raw/market-depin.json",
+    "retrieved_at_utc": "2026-12-02T09:37:39+00:00",
+    "sha256": "88ac9f557c8be413dce3d4c0fc926962e89176efe99267717efead5bde46cc76",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=depin&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-real-world-assets-rwa": {
+    "bytes": 339742,
+    "file": "raw/market-real-world-assets-rwa.json",
+    "retrieved_at_utc": "2026-12-02T09:39:10+00:00",
+    "sha256": "ba6ff8e19713579b0fc2b868e83bd655688d07db094aab39705d2db79797de89",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=real-world-assets-rwa&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-solana-ecosystem": {
+    "bytes": 393691,
+    "file": "raw/market-solana-ecosystem.json",
+    "retrieved_at_utc": "2026-12-02T09:39:30+00:00",
+    "sha256": "6055b79fd501eeaf7bb901b1850b40ea1b650fd96c9da9d65dd37a6ae32ece4e",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-solana-meme-coins": {
+    "bytes": 441543,
+    "file": "raw/market-solana-meme-coins.json",
+    "retrieved_at_utc": "2026-12-02T09:39:21+00:00",
+    "sha256": "ab18ddb2336847eaad970be320b73cfd5fff40a4e1f9e9e5733af672138093ed",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-meme-coins&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "market-token-2022": {
+    "bytes": 171795,
+    "file": "raw/market-token-2022.json",
+    "retrieved_at_utc": "2026-12-02T09:39:25+00:00",
+    "sha256": "374ce829fd3cb932840fd7a3476d29acb40e9749ffa989aa8dc0d61f08673430",
+    "status": 200,
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=token-2022&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=24h%2C7d"
+  },
+  "meta-aged-damm-30": {
+    "bytes": 37849,
+    "file": "raw/meta-aged-damm-30.json",
+    "retrieved_at_utc": "2026-12-02T09:43:54+00:00",
+    "sha256": "e2eac04c916af0f831042e4281cdde78356ba0d87a9c9e27f5f2f1816b9672b3",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/2xaqj16kC9vT8JuCD4FKaqduvtDgrcAcEHn4Mz3E7Bwq,A6n323D8RGWGbQexAaH9v6kizZpx8vXnUMTsMMu1UFqg,5Lc4eqjzYhTxiWtE7QGciNS5brxxpTa9c8c51tyrdbqA,AR1E5h2bnptFjAPN8n5pAKNcL4CWnfjfcTXB2oRjRXM,44sYYjxCFEGG2yGuX8FzXgdUQvRFyqtebty7KJB3pEbN,42CXHJQmX56yeDVm3y4hWkt8LYU3NyB8ntqzf5Q56oAN,FrSXyEUcvaTzTPVtNgcTM5rMu1nbUMN4x364NXv5Ayj9,7JwL8ZbDNApekfbHnvbkzBm713MoYBJcZ3jzauk8FXgg,H6eXKvHagpijoJstHx95j9RfFW4LYT92BRkhaUP56iUy,GzUe9qio1HYkHYMhAaoyba2GY7aFkFkEnN2x25iSF5hx,oWwb7y7SCZvaimHuZ7SLREMo9AY91B8To6iDt8NY6iF,4sizqCDGJbXdS31WQ7o2pivPTAp9KmuJcLoNV9ztQdmc,68Ka3RZUo82FPA3MRRKUH2dF8hospwd98Gn1aGfTfnFo,AmWZ2cEWGbtVfCJwzW3RR2veP4uR7QQzht6vURAWhxRx,6JQvD3KcRx7hZYz3UDsD6TDu1np7p7ZXHLfJvVZ2cjuS,FyCzXozX8nDogrRpFfvPfJeUTPiexYeaKfApWqg4tmKp,6DqrFYat52tpMSVxuPQrRj7vsu2QScHtPSVLWZyg3Ftf,BWAsTDXnm5gyUivTMEk7fSiLQW7cPLVfoUuvu5LqTXkV,GRgAFZF8kAHqW777wF3XtrjFLFpXaGYnKija54QakBjM,EyweEHgfFUdkBcdWgAug7rCspnWvCma9bKG2n4iUP77i,FUQ7ZbXu826C2Ynh4pRbP5o9uDJ4AgoD5k57oak9ooYQ,GzmXyBemHCtZTtzMP9zY6Z4dppxcTi4LVKve1NNpeLhz,Cu2jGVjrxBvJztdyXbUyB5CCan7pbijvvkWauhQJ7dki,985svTLczvTvW8bqPZZeWYHXQ5oB4FZXjHF5o2VsRfJG"
+  },
+  "meta-aged-damm-7": {
+    "bytes": 38528,
+    "file": "raw/meta-aged-damm-7.json",
+    "retrieved_at_utc": "2026-12-02T09:43:05+00:00",
+    "sha256": "64bb2fcdfd0c3db58c7eaf45b217a76f76abe11e004d039355a8b65762738f6b",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/6bYRiDPHX1ouhkzU1RxCZfnA44XZ32mfTguV2PSwY6kr,59NUCPoY69KRHmNVsJCH6aTun3DwQ5q6sAS4M3pyyUbo,ACvKxp8Hdx7zLVQSLmoS2Ygq9a6hTeo9asVQupYE8yzH,FzjJmcWw9RW6FFfQxeFr7F3WKavbm2FzCfw4RTg125di,B8reqQ1XiXQog4DxBFBDKrH4ppUaxb9gxxkBymFxWaFR,AwLtGaQwoyWcZb7LN2wfbdjXU8A6jpgdNNmaWK1pbAT5,67HADxQvUdP3X66NJouLrUEzrvHeTuusiJCCpKWE5qDR,8Xa5UcW3LQZgpv1wLEbngmLfa8z41MBEGSXK8uRLusYK,F12VjuwfkhB5VVkNXtDDw13wS5mu3Pf6kh13NtJB8Ve6,A6QXgEzur1jrzQJs9s2ndRBHEHtDSqJz3Qz9DYEZfTyX,5xiN3RSFobMLk7azNp7cZa11GtdizmuPhAbt26UwevT2,3eUwMVUgQ9MdqjEUHB8huCcAcdGVvNGjn4VELvxeSZat,4yp9DaBS3S3KL2m7FJ9bXZj2ao3Ra4XfXrBGckE2Ecgs,EbsSdy3CfQndVqUKZT45RUtWanzRisLbEL3htvcwDDtk,BChBmdMfptauRxW2KG6oTLSd7jpbJMfQoghKxvoD8t1J,6hmtT7tQKdcZkqHyiLZDTehEAFBFG524QDsoGPFuUxsk,FEW5sBYdgPjDtJb7rtTjDdePgTCUe7dhY3yRLMc3EkVE,HA2h5F9rMGwv52wiy6baS7hhC6h5W6zALzoQkHhPJWwY,3iLw1T1mXV61errsBpQu4javssFDw2CQdwNjFrLLUedM,DRM1ndZy4vEc64BV43TdJAA7qV4Tf4FGYXo3gxdNUQzj,13dBq1Y7iTfczqBWjjfxP9jxacgo3xfZosvMXmLp38dm,AsTxxue7kDmaZ6rKAwgdKjdsrs5En2YpywxQ6cLfJPeC,ASsHETd5EpngnYFzhHn4gkwFFTu7iK8mUecAnRN7uf8j,8d9XDEWTsCetgxRs8KP6Xtkzn3VzYvJUieV9hPvcmEtz"
+  },
+  "meta-aged-dlmm-30": {
+    "bytes": 36796,
+    "file": "raw/meta-aged-dlmm-30.json",
+    "retrieved_at_utc": "2026-12-02T09:42:41+00:00",
+    "sha256": "3d26eb787adc870beea78de21603a34f949b9a960e21e712e7cba55ece4b3e41",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/GDsdpaFFS62aMdgpq9ZisiJMGhUkc5pNgzkdMai75ZtL,5EqdM7FBGypHBZAm8duPxioAeJ2BTG1SvDrrPKc3fyj3,EKiRQmpX1Rdbcr8rpAX7R7aEPbeteXPQfKqtEp2y6btx,FkrquuXKw6TCTEkouFp95hjBpUzwrpG4RkiAVgThZz42,GUcxKrDsQZc1X7qi6sSv4A7ATyWwikjaLMZuRMi58Npg,8cNmiA2xH8BstM41AL8g8zc3B5fr6kMeKtjYkdmNNeyd,4yH1qg3kQzvddsnG9kftjP1HB1ouJMiCTfpvkDiN6eMY,27LS5PEXU7aL6S44mtzf1SbDYh8fnwudLvaXKYZfDLwM,3aoFfnbdyh3FwwEFzGSCPtnULr8cJW5ARg3jJj8JLGmu,9rc7tnxh9Q69f5z6hBzrsGhAtHD9LNeARdvgj3Ytc47q,9uZcaksdosEp4EkhBhn4LtNEfSdMHzeBe5KNQF7RKPTz,5uShBrn7Gy19cHyNist6hf3LxAzrWVKNSfgVCAqKwGmZ,BAVdHMCuZXvcJj9LAgmPEg7zFdMC69VJAePZ4MYrgMvQ,9zqAooGhcRUwBt9q9U2ViaaEwJRBztZVYs3UJ8Je7FgW,2MKtb2UwMbx6tezrXKezsTQAcqAo8ZGWKK9mkPWF6LAo,5JoTzA69N12iVuGebZjXRWLv1EKSdBPBC1s6Fqzenjcf,4Dhi3e7buVPe39MgbDCscwR4LY4mJDa7Tnso8rFDVTmx,7JVNcSrX69WM8MWqyASVCXbKh8iEprtwJ4jJxGczsEYG,2UqEU4VJNYLYXQ4KNewegsuFtH8ZMpPNvLzpwSDT6LLQ,GixbK8JRNCqtq7HrTLAjbrPVJTkdtgfP2zpNeJeDFqm3,ALHgcAd2GpDGFHLAvcrBFBfJQHv252s4zKBTXXW6iUxH,H3ZhG2j4fWNBrRn4uH63pYu2ZD5is1fakq4GGPUQiXww,7opgAXDjBvtga4AwmcAoGQnSbZiSqK1KAGdp6T1H2YTM,5A6Vxy8jvxXKt3JPqrX3W39d16Gbks6V9PiS3Fc6F1D9"
+  },
+  "meta-aged-dlmm-7": {
+    "bytes": 37681,
+    "file": "raw/meta-aged-dlmm-7.json",
+    "retrieved_at_utc": "2026-12-02T09:42:04+00:00",
+    "sha256": "bcb6e35ec1def8958568701c684549e43113cdd49e86e4dc1078f7200ec1559c",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/pDS9Gm5dqWtzBpcXUKKJUVDAxPQxMp31sdT2G9ZprhE,BQMgN8dLcL2jYxXQkXbEJ5SZJFoaWd3g8EufcuYBT6vB,HUsqjTupNDPMaqR8X1Yv92P2ctGREeBywhvvKgEmPy62,EXWUUH9Au6XimBjgaJ5RxP1ZfWz6JVxzjs8cNRyyxLNr,5B2yhAkaM2WSAcfAewzND4cGNQRBRdPmENSr67jJYHis,6HfgUd7WLGEAsmYR2NWu2H11qpowzq1gXQGbUzYrwrb,8W4qk5sGUpMkj76trXzhExtrjkkrUVWygcMkKWWZyHdj,BW2R1KKhUivYSetsXWB2sYY2We9mC6YbkMaFTiC4kvan,3zd6CXiCYPsfBCrkWEzQNNsz3yxDoW6A2CDfLwAFkThk,GSpaaAMpPrNqbRhnpSoD7hkWQwzdsfJhD3NkJrbZGuuY,F1ZMNrr4YEiY6AWbj1mD7efnEdStUrjivCd83RGLQpEm,38mmZP7Dc8rRRGU7pupxqGkw55Fz8G8fZULwKrU45Bi9,7avCmJmywn8sNbDfMtoL26c1aTU3XwuCraLGbWRFmN6q,FURFispFEQo9fuuwREus2dwMsRfQCCy7xVPkYts3L92A,65YerMPUtzXA9JzRoeUB5znbuE45S2wrLkcvv2uX7VbK,FKBVZE8UuBemmePPv3tzZYDPgTopR315LvLx5nddA8iQ,G8Rr2wN3V6PLikyFboV1uTdMcc62uTqGqU2jxc6dGx6U,DnMaKoQiXVNZaNQLDcA6tb4JRR8LhagnWccnYnmJYVEJ,BJbLrFSdSaYUtbudDd4A5wWNkn4wWgL43oLYiLXBi3Xs,G3XXC2kXLCiqtVEWQ396BmGptmY1a8RSSNegpMKsbw6M,GAUkBpXUqv28tGLwCvgs2KBdQ25Nhgb17V3CjVcNVbnT,BuixgrAWUMHY6z723RLTzzRRhKMZdzmtg3yPEMd9fRWa,52YtUrwSKH58KkPFxH6SeQx4iWAM7suyFbJhYiCAzo8J,Gkpwaje9SpHdFaWJAkxZmWTF2WViH5FVjH45TSdR9E2T"
+  },
+  "new": {
+    "bytes": 32202,
+    "file": "raw/new.json",
+    "retrieved_at_utc": "2026-12-02T09:37:28+00:00",
+    "sha256": "6b0147ba226606a853ae7b62c5182b93fd25493b5257db5f5b3420067d712ddb",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1"
+  },
+  "reserve-2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub": {
+    "bytes": 205,
+    "file": "raw/reserve-2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub.json",
+    "retrieved_at_utc": "2026-12-02T09:42:56+00:00",
+    "sha256": "6747dc1f7fde3074d4844ce8bbdcddff37aa18fc91986ab68770e16f6d51a209",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub"
+  },
+  "reserve-3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF": {
+    "bytes": 1259,
+    "file": "raw/reserve-3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF.json",
+    "retrieved_at_utc": "2026-12-02T09:43:00+00:00",
+    "sha256": "67fbd3d1feaca921ff775a58b54d75ee543f8e3286341c7131192d6b2e717fd6",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF"
+  },
+  "reserve-3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt": {
+    "bytes": 202,
+    "file": "raw/reserve-3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt.json",
+    "retrieved_at_utc": "2026-12-02T09:43:01+00:00",
+    "sha256": "ca13ae7fcb2c74875d23888ac9393b4d9120b93ead1b067c02633af61be57521",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=3sAkC4WCr1YgHeAXbVhaFtzCxbq7nVAuPrd8J3q1K5zt"
+  },
+  "reserve-4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1": {
+    "bytes": 649,
+    "file": "raw/reserve-4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1.json",
+    "retrieved_at_utc": "2026-12-02T09:42:54+00:00",
+    "sha256": "99d11d7476a45b1c94c7482e6f61553bfa6a7b57fd173afea56b1034fd977ada",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1"
+  },
+  "reserve-58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2": {
+    "bytes": 1319,
+    "file": "raw/reserve-58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2.json",
+    "retrieved_at_utc": "2026-12-02T09:43:02+00:00",
+    "sha256": "51f842877e072e5b5d297908e592f6b684a158e474c86c3c41623537544cd460",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2"
+  },
+  "reserve-7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H": {
+    "bytes": 1005,
+    "file": "raw/reserve-7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H.json",
+    "retrieved_at_utc": "2026-12-02T09:42:55+00:00",
+    "sha256": "20e45c2853409006090d3f942e09acd643fa17e16cae3e558d7112197e92a7e1",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=7DFVkReyQT52W1ocZ6Xuva1QSqa6KeGuk9boGALi9C4H"
+  },
+  "reserve-8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ": {
+    "bytes": 1256,
+    "file": "raw/reserve-8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ.json",
+    "retrieved_at_utc": "2026-12-02T09:42:54+00:00",
+    "sha256": "9606c6f02015208c435f92715d5e3c6470da87bec96075bed47987eba5f79796",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ"
+  },
+  "reserve-8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj": {
+    "bytes": 1259,
+    "file": "raw/reserve-8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj.json",
+    "retrieved_at_utc": "2026-12-02T09:42:58+00:00",
+    "sha256": "d24de9ba71112dcf502ee3e678093d1583db1843bc3df6a513b36ca06f454c7d",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj"
+  },
+  "reserve-AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw": {
+    "bytes": 1240,
+    "file": "raw/reserve-AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw.json",
+    "retrieved_at_utc": "2026-12-02T09:43:06+00:00",
+    "sha256": "de18c492d022bd1aec525be50a397f843973254c08597eeaa24d1eeee7a903c5",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw"
+  },
+  "reserve-E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF": {
+    "bytes": 201,
+    "file": "raw/reserve-E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF.json",
+    "retrieved_at_utc": "2026-12-02T09:43:06+00:00",
+    "sha256": "0673991fa65326494ada8400f68d7d5d64b2e6750da1cee3ca464dd2e2fc51d7",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=E9UjQPqEeE9TgviD5zqkEb52zMP6HkiGb9QEJw47hJpF"
+  },
+  "reserve-Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD": {
+    "bytes": 1169,
+    "file": "raw/reserve-Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD.json",
+    "retrieved_at_utc": "2026-12-02T09:43:01+00:00",
+    "sha256": "4590ce6b3177d627e6066822db41ba5df4c17a18840e1bec581af57a7cd9ee7f",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=Gw7e2iLEkb4zbBKQuxnXobxsgpeQafTg1dwZgWFommFD"
+  },
+  "reserve-HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ": {
+    "bytes": 1289,
+    "file": "raw/reserve-HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ.json",
+    "retrieved_at_utc": "2026-12-02T09:43:04+00:00",
+    "sha256": "e1c337e8394be8e80803c64b3fb84bd51246c3a58520888fda077d4ab1594fff",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ"
+  },
+  "reserve-Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
+    "bytes": 1289,
+    "file": "raw/reserve-Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp.json",
+    "retrieved_at_utc": "2026-12-02T09:43:03+00:00",
+    "sha256": "02222f055b642697a7f85df95c471801060c09754580469e9c8895503779bc96",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp"
+  },
+  "reserve-zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ": {
+    "bytes": 1229,
+    "file": "raw/reserve-zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ.json",
+    "retrieved_at_utc": "2026-12-02T09:42:57+00:00",
+    "sha256": "a6698dc09535568300488f095d375d30975a154275af32657f8a443cd24029e2",
+    "status": 200,
+    "url": "https://api-v3.raydium.io/pools/line/liquidity?id=zHGN3Kh1miQSuehUWD1TPYTxkCkUrtT8foNxtASsiKJ"
+  },
+  "trending": {
+    "bytes": 33490,
+    "file": "raw/trending.json",
+    "retrieved_at_utc": "2026-12-02T09:37:36+00:00",
+    "sha256": "98ca41b8ff21e334da4e464952cce312479130725726f9d1812a711d4337c627",
+    "status": 200,
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1"
+  }
+}

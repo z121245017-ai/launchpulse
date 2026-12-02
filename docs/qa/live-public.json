@@ -1,0 +1,44 @@
+{
+  "mode": "real public keyless HTTPS",
+  "responses": [
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false",
+      "status": 200
+    }
+  ],
+  "load-cats": "Live category tape loaded. The historical basket keeps its frozen anchors.",
+  "load-pool": "Live pool loaded · 56 closed daily candles. Open Survival study.",
+  "liveReceipts": [
+    {
+      "id": "live-70908dafffcd02bfbc",
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "retrieved_at_utc": "2026-12-02T10:06:42.519Z",
+      "sha256": "70908dafffcd02bfbcbf770c4f72c0b667ac10df1b8326eba8d0330992c87f4a",
+      "file": ""
+    },
+    {
+      "id": "live-576b8497ed4d843c2a",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "retrieved_at_utc": "2026-12-02T10:06:43.397Z",
+      "sha256": "576b8497ed4d843c2a2913fa953188203d69a84bf76d29a6eec1d9a93c8823cb",
+      "file": ""
+    },
+    {
+      "id": "live-643e11343234262c0d",
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr/ohlcv/day?aggregate=1&limit=100&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false",
+      "retrieved_at_utc": "2026-12-02T10:06:43.918Z",
+      "sha256": "643e11343234262c0d009630974da8e07cf9cd17f46ca1c9029a6c51abb034c1",
+      "file": ""
+    }
+  ],
+  "restored": true,
+  "result": "PASS"
+}

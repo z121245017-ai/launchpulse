@@ -1,0 +1,7 @@
+* text=auto
+data/raw/** -text -diff
+data/snapshot.json -text
+docs/results/*.csv -text
+*.tgz binary
+*.mp4 binary
+*.png binary

@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "credentialScanner": "gitleaks version is set by build process",
+  "scannerBinarySHA256": "ca1faf526f5b977fd6cba1044b27fb53c935a73ddba77c3179de1424e95bb19e",
+  "personalPaths": 0,
+  "workspaceMentions": 0,
+  "credentialMaterial": 0,
+  "verifiedVendorPackages": 77,
+  "publicCiBuildAccountPackages": [
+    "node_modules/@rolldown/binding-darwin-arm64",
+    "node_modules/@rolldown/binding-darwin-x64",
+    "node_modules/fsevents",
+    "node_modules/lightningcss-darwin-arm64",
+    "node_modules/lightningcss-darwin-x64"
+  ],
+  "commentExamplesNormalized": 4,
+  "counts": {
+    "releaseFiles": 309,
+    "decompressedDependencyFiles": 1208,
+    "dependencyTextFiles": 1142,
+    "credentialScannerFindings": 97,
+    "unresolvedCredentialFindings": 0
+  },
+  "candidateDispositions": {
+    "exact public platform address": 92,
+    "reviewed upstream documentation or protocol identifier": 5
+  }
+}

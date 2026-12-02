@@ -1,0 +1,93 @@
+{
+  "result": "PASS",
+  "stream": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "88.000000",
+    "nb_frames": "2112"
+  },
+  "sha256": "b6ab9b93c3f97c01931423ee8d9b692a5c853336b948c0af1e592b1f6084553a",
+  "decodedFrames": 2112,
+  "upperUiY": [
+    0,
+    959
+  ],
+  "captionBandY": [
+    960,
+    1079
+  ],
+  "observedLightGlyphY": [
+    1005,
+    1036
+  ],
+  "minUiLumaAt959": 245,
+  "maxBandLumaAt960": 34,
+  "scenes": [
+    {
+      "scene": 1,
+      "seconds": 7.0,
+      "upperUiSSIM": 0.996531,
+      "minCaptionPSNRdB": 50.68,
+      "comparedBandFrames": 264,
+      "decodedFrame": "decoded-01.png",
+      "sha256": "9e58027b02cbd2fbd5a085a0efb96a2da7c4bf579028e633fdfb534649974de1"
+    },
+    {
+      "scene": 2,
+      "seconds": 18.0,
+      "upperUiSSIM": 0.997419,
+      "minCaptionPSNRdB": 50.46,
+      "comparedBandFrames": 264
+    },
+    {
+      "scene": 3,
+      "seconds": 29.0,
+      "upperUiSSIM": 0.997283,
+      "minCaptionPSNRdB": 51.1,
+      "comparedBandFrames": 264
+    },
+    {
+      "scene": 4,
+      "seconds": 40.0,
+      "upperUiSSIM": 0.997362,
+      "minCaptionPSNRdB": 49.99,
+      "comparedBandFrames": 264,
+      "decodedFrame": "decoded-04.png",
+      "sha256": "89cf08e4552759144545d430d8327cc2c6f72424603da35849399f813ccdea6b"
+    },
+    {
+      "scene": 5,
+      "seconds": 51.0,
+      "upperUiSSIM": 0.997062,
+      "minCaptionPSNRdB": 50.29,
+      "comparedBandFrames": 264
+    },
+    {
+      "scene": 6,
+      "seconds": 62.0,
+      "upperUiSSIM": 0.998034,
+      "minCaptionPSNRdB": 50.58,
+      "comparedBandFrames": 264
+    },
+    {
+      "scene": 7,
+      "seconds": 73.0,
+      "upperUiSSIM": 0.99736,
+      "minCaptionPSNRdB": 51.22,
+      "comparedBandFrames": 264
+    },
+    {
+      "scene": 8,
+      "seconds": 84.0,
+      "upperUiSSIM": 0.997526,
+      "minCaptionPSNRdB": 50.33,
+      "comparedBandFrames": 264,
+      "decodedFrame": "decoded-08.png",
+      "sha256": "09f6c0182c77424aea752da11f90bc6e6679defffec83852dbea94ef5edc162f"
+    }
+  ]
+}

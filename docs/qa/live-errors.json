@@ -1,0 +1,28 @@
+{
+  "mode": "transport fixtures",
+  "responses": [
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "status": 429
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "status": 200
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "status": 503
+    },
+    {
+      "url": "https://api.coingecko.com/api/v3/coins/categories",
+      "status": 429
+    }
+  ],
+  "checks": [
+    "429 wait shown and exactly one retry succeeds",
+    "503 retains the labeled prior overlay",
+    "navigation cancels a rate-limited read",
+    "restore returns frozen capture"
+  ],
+  "result": "PASS"
+}
