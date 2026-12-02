@@ -24,15 +24,15 @@ GeckoTerminal verifies Solana pool addresses and both mints, and provides daily 
 
 | Field | Value for the submitter |
 | --- | --- |
-| Public repository | [REPO_URL] |
-| Public demo | [DEMO_URL] |
-| English demo video | [VIDEO_URL] |
+| Public repository | https://github.com/z121245017-ai/launchpulse |
+| Public demo | https://z121245017-ai.github.io/launchpulse/ |
+| English demo video | https://github.com/z121245017-ai/launchpulse/releases/download/v1.0.0/demo_launchpulse_1080p.mp4 |
 | Published research note, if desired | [NOTE_URL] |
 | Local video for upload | `docs/demo_launchpulse_1080p.mp4` |
 | Track | Analytics, Data & Media |
 
 ## Draft X post
 
-Of 57 sampled Solana pools, only 4 had enough evidence to assess day 30. One cleared our liquidity and volume floors. Explore the missing outcomes, test the thresholds and take the chart. Data from @coingecko and GeckoTerminal. [DEMO_URL]
+Of 57 sampled Solana pools, only 4 had enough evidence to assess day 30. One cleared our liquidity and volume floors. Explore the missing outcomes, test the thresholds and take the chart. Data from @coingecko and GeckoTerminal. https://z121245017-ai.github.io/launchpulse/
 
 The five-post version links its individual research claims to the companion note. Replace the draft URLs at publication. [X research thread](results/x-thread.txt) · [Cited note](results/weekly-note.md).
