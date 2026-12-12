@@ -2,8 +2,8 @@
 import argparse,hashlib,os,shutil,zipfile
 from pathlib import Path,PurePosixPath
 ROOT=Path(__file__).resolve().parents[1]
-TOP={'.env.example','.gitattributes','.gitignore','.npmrc','LICENSE','README.md','THIRD_PARTY_NOTICES.md','Gemini交付.md','index.html','package-lock.json','package.json','tsconfig.json','vite.config.ts'}
-DIRS={'core','web','data','scripts','tests','docs','dist','vendor','licenses'}
+TOP={'.env.example','.gitattributes','.gitignore','.npmrc','LICENSE','README.md','UPGRADE_NOTES.md','THIRD_PARTY_NOTICES.md','Gemini交付.md','index.html','package-lock.json','package.json','tsconfig.json','vite.config.ts'}
+DIRS={'artifacts','core','web','data','scripts','tests','docs','dist','vendor','licenses'}
 def files(root):
     result=[]
     for p in root.iterdir():

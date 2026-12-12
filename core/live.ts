@@ -1,4 +1,4 @@
-import {DAY} from './schema.ts';
+import {DAY,decimal,instant} from './schema.ts';
 import type {Pool,Receipt,Snapshot} from './schema.ts';
 export type Access={mode:'public'|'demo'|'analyst';key:string};
 type Read=typeof fetch;
@@ -16,6 +16,7 @@ export async function readPublic(service:'chain'|'market',path:string,a:Access,n
  const host=a.mode==='analyst'?PRO:CG;const url=(service==='chain'?(a.mode==='public'?GT:host+'/onchain'):host)+path;
  const headers:Record<string,string>={};if(a.mode!=='public')headers[a.mode==='demo'?'x-cg-demo-api-key':'x-cg-pro-api-key']=a.key.trim();
  for(let i=0;i<2;i++){
+   if(signal?.aborted)throw Error('Canceled');
    const timer=new AbortController(),id=setTimeout(()=>timer.abort(),12000);
    let resp:Response;let body:ArrayBuffer|undefined;
    try{resp=await fetcher(url,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',headers,signal:signal?AbortSignal.any([signal,timer.signal]):timer.signal});if(resp.ok)body=await resp.arrayBuffer();}
@@ -29,6 +30,26 @@ export async function readPublic(service:'chain'|'market',path:string,a:Access,n
  }
  throw Error('Rate limited');
 }
+/** The research desk can fall back locally. Transport functions still require
+ * credentials in keyed modes and never silently switch to a public host. */
+export async function readDesk(frozen:Snapshot, current:Snapshot, address:string|null, access:Access,
+  notify:(message:string)=>void, options:{offline?:boolean;signal?:AbortSignal;fetcher?:Read}={}) {
+  const {offline,signal,fetcher}=options;
+  if(signal?.aborted)throw Error('Canceled');
+  if(address!==null&&!validAddress(address))throw Error('Enter a 32-byte Solana pool address');
+  const missing=access.mode!=='public'&&!access.key.trim();
+  if(offline||missing){
+    const pool=address===null?null:frozen.pools.find(p=>p.address===address);
+    if(address!==null&&!pool)throw Error('Pool is outside the frozen cache');
+    const snapshot=pool?{...frozen,pools:[pool]}:frozen;
+    return {snapshot,cached:true,reason:missing?'No API key':'Offline mode'};
+  }
+  const snapshot=address===null
+    ?await liveCategories(current,access,notify,signal,fetcher)
+    :await livePool({...current,pools:frozen.pools},address,access,notify,signal,fetcher);
+  return {snapshot,cached:false,reason:''};
+}
+
 export async function livePool(s:Snapshot,address:string,a:Access,notify:(v:string)=>void,signal?:AbortSignal,fetcher:Read=fetch){
  if(!validAddress(address))throw Error('Enter a 32-byte Solana pool address');
  const path='/networks/solana/pools/'+address;
@@ -38,11 +59,11 @@ export async function livePool(s:Snapshot,address:string,a:Access,notify:(v:stri
  const candle=await readPublic('chain',path+'/ohlcv/day?aggregate=1&limit=100&before_timestamp='+(cut-1)+'&currency=usd&token=base&include_empty_intervals=false',a,notify,signal,fetcher);
  const mint=(k:string)=>String(m.relationships[k+'_token'].data.id).replace(/^solana_/,'');
  if(candle.doc.meta?.base?.address!==mint('base')||candle.doc.meta?.quote?.address!==mint('quote'))throw Error('OHLCV token identity mismatch');
- const born=Math.floor(Date.parse(att.pool_created_at)/1000);
- if(!Number.isFinite(born)||born>at)throw Error('Missing pool creation time');
- const num=(v:unknown)=>{if(v===null||v===undefined||v==='')return null;const n=Number(v);if(!Number.isFinite(n)||n<0)throw Error('Invalid provider amount');return n;};
+ const born=instant(att.pool_created_at);
+ if(born===null||born>at)throw Error('Missing pool creation time');
+ const num=(v:unknown)=>{if(v==null||(typeof v==='string'&&!v.trim()))return null;const n=decimal(v);if(n===null)throw Error('Invalid provider amount');return n;};
  const bars:Pool['bars']=[];const list=candle.doc.data?.attributes?.ohlcv_list;if(!Array.isArray(list))throw Error('Missing OHLCV response');
- list.forEach((b:number[],i:number)=>{if(b.length!==6||!b.every(Number.isFinite)||b[0]%DAY||b[0]>=cut||Math.min(...b.slice(1))<0||b[2]<Math.max(b[1],b[4])||b[3]>Math.min(b[1],b[4]))throw Error('Invalid completed OHLCV');
+ list.forEach((b:number[],i:number)=>{if(!Array.isArray(b)||b.length!==6||!b.every(Number.isFinite)||b[0]%DAY||b[0]>=cut||Math.min(...b.slice(1))<0||b[2]<Math.max(b[1],b[4])||b[3]>Math.min(b[1],b[4]))throw Error('Invalid completed OHLCV');
    if(b[0]+DAY>born)bars.push([b[0],b[1],b[2],b[3],b[4],b[5],i]);});
  bars.sort((x,y)=>x[0]-y[0]);if(new Set(bars.map(b=>b[0])).size!==bars.length)throw Error('Duplicate candle');
  const known=s.pools.find(p=>p.address===address);

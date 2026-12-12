@@ -83,5 +83,7 @@ if __name__=="__main__":
     snapshot=build();out=(json.dumps(snapshot,ensure_ascii=False,separators=(",",":"),allow_nan=False)+"\n").encode()
     if args.verify:
         if TARGET.read_bytes()!=out:raise SystemExit("Frozen snapshot mismatch")
+        if hashlib.sha256(out).hexdigest()!="8db010dddef3322e6d073e4758ee981d6535492b08d7cc552983e7f33db42c96":
+            raise SystemExit("Unexpected edition digest")
     else:write(TARGET,out)
     print("pools",len(snapshot["pools"]),"bars",sum(len(x["bars"]) for x in snapshot["pools"]),"original responses",len(snapshot["receipts"]),"snapshot",hashlib.sha256(out).hexdigest())

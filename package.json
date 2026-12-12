@@ -11,7 +11,10 @@
     "dev": "vite --host 127.0.0.1",
     "live": "node --use-env-proxy --env-file-if-exists=.env scripts/live-read.mjs",
     "test": "vitest run --maxWorkers=2",
-    "build": "tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "check": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "build": "npm run verify:data && npm run check && vite build && node scripts/standalone.mjs",
+    "qa:offline": "python3 -B -W error scripts/verify-checkout.py",
+    "qa:pulse": "node scripts/pulse-browser.mjs",
     "verify:data": "python3 scripts/freeze.py --verify",
     "report": "node core/cli.ts",
     "qa:browser": "node scripts/browser.mjs"

@@ -7,7 +7,7 @@ export const pp=(x:number|null)=>x===null?'—':(x>0?'+':'')+x.toFixed(x!==0&&Ma
 export const usd=(x:number|null)=>x===null?'—':new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:Math.abs(x)>=1e6?'compact':'standard',maximumFractionDigits:Math.abs(x)>=1e6?2:0}).format(x);
 export function citation(s:Snapshot,ref:string){
   const split=ref.indexOf('#'),id=ref.slice(0,split),pointer=ref.slice(split+1),receipt=s.receipts[id];
-  if(split<1||!receipt||(pointer!==''&&!pointer.startsWith('/')))throw new Error('Missing source receipt '+ref);
+  if(split<1||!Object.hasOwn(s.receipts,id)||!receipt||(pointer!==''&&!pointer.startsWith('/')))throw new Error('Missing source receipt '+ref);
   return {id,pointer,...receipt};
 }
 export interface Claim {prefix:string;value:string;suffix:string;refs:string[]}

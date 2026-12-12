@@ -1,0 +1,571 @@
+{
+  "browser": "Chromium 147.0.7727.15",
+  "mode": "offline file, no key",
+  "offlineHtmlSHA256": "e2d839708f74e84222f8a1c6b3a1af5dcd935963dbbe4dc81f2aba87acaeb134",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 800,
+      "screenshot": "artifacts/screenshots/pulse-1280x800.png",
+      "sha256": "592a92eb30f713de6ada06e70deac5c36565dc467b32456589db405f9e3aec9a",
+      "errors": [],
+      "externalRequests": [],
+      "checks": [
+        {
+          "state": "all pools",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 127
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 135
+        },
+        {
+          "state": "page 2",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 128
+        },
+        {
+          "state": "page 3",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 128
+        },
+        {
+          "state": "page 4",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 128
+        },
+        {
+          "state": "page 5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 128
+        },
+        {
+          "state": "page 6",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 114
+        },
+        {
+          "state": "new",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "export m5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 138
+        },
+        {
+          "state": "other window",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "evidence",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 184
+        },
+        {
+          "state": "flagged",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 138
+        },
+        {
+          "state": "volume",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 129
+        },
+        {
+          "state": "venue and order",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "m5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "m15",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "m30",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "h1",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "h6",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 130
+        },
+        {
+          "state": "filtered search",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 88
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 96
+        },
+        {
+          "state": "no results",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 56
+        },
+        {
+          "state": "method",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 113
+        },
+        {
+          "state": "study",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 163
+        },
+        {
+          "state": "rotation",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 112
+        },
+        {
+          "state": "studio",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 55
+        },
+        {
+          "state": "sources",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 40
+        },
+        {
+          "state": "cached study",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 96
+        },
+        {
+          "state": "return",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 127
+        }
+      ],
+      "downloads": [
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 6066,
+          "sha256": "14fb8ef1e46a664317d5320203dcd1767e35a1f3256c16a3ca627242498c9656"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 30569,
+          "sha256": "e4250dc73b186ce0f54e87e82996eea9cbc4b381282d2a64a91fce123355721b"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 23503,
+          "sha256": "639c5de7f49a33222ed8a685b13ead4f0575962023b509ea72ecc13e55d46549"
+        },
+        {
+          "file": "launchpulse-pulse-5m.md",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 3479,
+          "sha256": "48a1a0815536bd9017de561a806a678e747688957eacfedb0085981011cae6b3"
+        },
+        {
+          "file": "launchpulse-pulse-5m.json",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 15381,
+          "sha256": "54103c951b7e8c22fcd29802ff678c352e07391af94ed93050229e41422faef8"
+        },
+        {
+          "file": "launchpulse-pulse-5m.csv",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 11946,
+          "sha256": "03234fefc8f33632113622e09d0eab51a096a0d79ccc3c34a2c10db55a040b5e"
+        },
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 3501,
+          "sha256": "698c896bc98c174e7d8b96d05440f9a5be5b10c0c02d99bf583f8e0bf66e1add"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 12680,
+          "sha256": "1caf7d746ef0e77590fa83ee24c4decde6d0c9f50fb99e8e1b606bf5d6fb04cc"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 10239,
+          "sha256": "826a91c2345a95fa3b0444b3ff860e82abce6aeef60c1dcaa88cfaedb673486e"
+        },
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 1571,
+          "sha256": "74fd404a4d57c5705175d9574855f4837e4511e55fb03ea0d6900fb16234f849"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 1965,
+          "sha256": "c73ddab9839dc1e52c7a05036777723c040c710a74932f3f7e76ae492c93d3ec"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 2054,
+          "sha256": "586198284aa0441fb54f49ec7e3c74c005404cedf04a880e073468e948c15fcb"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screenshot": "artifacts/screenshots/pulse-390x844.png",
+      "sha256": "1d58987cb7411be277083ed830293b7032bb53652b977f9e375e06c2f5b8148b",
+      "errors": [],
+      "externalRequests": [],
+      "checks": [
+        {
+          "state": "all pools",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 121
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 131
+        },
+        {
+          "state": "page 2",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 122
+        },
+        {
+          "state": "page 3",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "page 4",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 127
+        },
+        {
+          "state": "page 5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 129
+        },
+        {
+          "state": "page 6",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 114
+        },
+        {
+          "state": "new",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "export m5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 134
+        },
+        {
+          "state": "other window",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "evidence",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 186
+        },
+        {
+          "state": "flagged",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 134
+        },
+        {
+          "state": "volume",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "venue and order",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 125
+        },
+        {
+          "state": "m5",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "m15",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "m30",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "h1",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "h6",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 124
+        },
+        {
+          "state": "h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 125
+        },
+        {
+          "state": "filtered search",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 88
+        },
+        {
+          "state": "export h24",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 98
+        },
+        {
+          "state": "no results",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 57
+        },
+        {
+          "state": "method",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 112
+        },
+        {
+          "state": "study",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 162
+        },
+        {
+          "state": "rotation",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 113
+        },
+        {
+          "state": "studio",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 57
+        },
+        {
+          "state": "sources",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 43
+        },
+        {
+          "state": "cached study",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 95
+        },
+        {
+          "state": "return",
+          "horizontal": 0,
+          "issues": [],
+          "boxes": 121
+        }
+      ],
+      "downloads": [
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 6066,
+          "sha256": "14fb8ef1e46a664317d5320203dcd1767e35a1f3256c16a3ca627242498c9656"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 30569,
+          "sha256": "e4250dc73b186ce0f54e87e82996eea9cbc4b381282d2a64a91fce123355721b"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 40,
+          "bytes": 23503,
+          "sha256": "639c5de7f49a33222ed8a685b13ead4f0575962023b509ea72ecc13e55d46549"
+        },
+        {
+          "file": "launchpulse-pulse-5m.md",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 3479,
+          "sha256": "48a1a0815536bd9017de561a806a678e747688957eacfedb0085981011cae6b3"
+        },
+        {
+          "file": "launchpulse-pulse-5m.json",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 15381,
+          "sha256": "54103c951b7e8c22fcd29802ff678c352e07391af94ed93050229e41422faef8"
+        },
+        {
+          "file": "launchpulse-pulse-5m.csv",
+          "window": "m5",
+          "rows": 20,
+          "bytes": 11946,
+          "sha256": "03234fefc8f33632113622e09d0eab51a096a0d79ccc3c34a2c10db55a040b5e"
+        },
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 3501,
+          "sha256": "698c896bc98c174e7d8b96d05440f9a5be5b10c0c02d99bf583f8e0bf66e1add"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 12680,
+          "sha256": "1caf7d746ef0e77590fa83ee24c4decde6d0c9f50fb99e8e1b606bf5d6fb04cc"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 15,
+          "bytes": 10239,
+          "sha256": "826a91c2345a95fa3b0444b3ff860e82abce6aeef60c1dcaa88cfaedb673486e"
+        },
+        {
+          "file": "launchpulse-pulse-24h.md",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 1571,
+          "sha256": "74fd404a4d57c5705175d9574855f4837e4511e55fb03ea0d6900fb16234f849"
+        },
+        {
+          "file": "launchpulse-pulse-24h.json",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 1965,
+          "sha256": "c73ddab9839dc1e52c7a05036777723c040c710a74932f3f7e76ae492c93d3ec"
+        },
+        {
+          "file": "launchpulse-pulse-24h.csv",
+          "window": "h24",
+          "rows": 1,
+          "bytes": 2054,
+          "sha256": "586198284aa0441fb54f49ec7e3c74c005404cedf04a880e073468e948c15fcb"
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,11 @@
 
 ## Open the edition
 
-Extract the entire ZIP and double-click [dist/offline.html](dist/offline.html). Its JavaScript, styles, fonts and research snapshot are embedded. Relative links in the source drawers open the archived HTTP bodies alongside the page. An 88-second English screen recording shows the two threshold examples, the weekly note and a downloaded publication card. [Watch the demo](docs/demo_launchpulse_1080p.mp4).
+Open [dist/offline.html](dist/offline.html) directly from the checkout or an extracted archive. Its JavaScript, styles, fonts and research snapshot are embedded. Relative links in the source drawers open the archived HTTP bodies alongside the page. An 88-second English screen recording shows the two threshold examples, the weekly note and a downloaded publication card. [Watch the demo](docs/demo_launchpulse_1080p.mp4).
+
+Choose **Pool pulse** for the [offline discovery dashboard](dist/offline.html#pulse). Compare 40 Solana pools across six windows, inspect the source of each flag, then export all matching rows as a JSON, Markdown or typed CSV brief. These two archived discovery pages are separate from the survival sample.
+
+![Pool pulse ranking and source inspector](artifacts/screenshots/pulse-1280x800.png)
 
 ![Survival definition, measured denominators and age curve](docs/screenshots/01-survival.png)
 
@@ -18,7 +22,18 @@ Extract the entire ZIP and double-click [dist/offline.html](dist/offline.html). 
 
 ## Local setup and independent replay
 
-Use Node 24, npm 11 and Python 3.9 or newer. The reading edition runs directly in a browser. The offline build uses the tarballs in `vendor/` and an isolated npm cache.
+Reading the offline edition requires only a browser. For this public checkout use Node 24, npm 11, Python 3.9 or newer and a local Chromium. With the lockfile packages cached for your platform, run the following offline. Skip installation when the dependencies are already present.
+
+```sh
+npm ci --offline --ignore-scripts --no-audit --no-fund
+npm run qa:offline
+```
+
+The checkout has no `vendor/` directory. On an uncached machine, provision the locked dependencies first. The source checks cover static analysis, the frozen inputs, tests, the build, the independent Decimal replay and both browser suites. Set `CHROMIUM_PATH` if automatic discovery fails.
+
+### Original sealed archive
+
+The following installer and ZIP replay instructions apply to the original release archive with its bundled tarballs and film proof. The recorded `docs/qa/` results describe that edition.
 
 ```sh
 python3 scripts/offline-install.py
@@ -44,7 +59,7 @@ The frozen edition binds 133 original public response bodies to an exact URL, UT
 
 The last original response was frozen at **2026-12-02 09:56:19 UTC**. Each observation retains its own retrieval time. `npm run verify:data` checks response lengths and hashes, recomputes the snapshot from those bodies and verifies it byte for byte. The frozen snapshot SHA-256 is `8db010dddef3322e6d073e4758ee981d6535492b08d7cc552983e7f33db42c96`.
 
-The Sources & live tab starts in Public mode. An explicit click reads the provider. Choose Demo or Analyst and enter an optional key in Access settings. The key stays in memory and is sent in the corresponding CoinGecko header. `.env.example` also documents the two optional, local environment variables for the CLI. The CLI can use the machine’s configured HTTPS proxy. Keep credentials local.
+The Sources & live tab starts in Public mode. The file edition always uses the frozen cache. On the hosted index, an explicit click can read the provider. An empty Demo or Analyst key falls back to labeled cached data. The CLI accepts `--offline` for cache-only access. Choose Demo or Analyst and enter an optional key in Access settings. The key stays in memory and is sent in the corresponding CoinGecko header. `.env.example` also documents the two optional, local environment variables for the CLI. The CLI can use the machine’s configured HTTPS proxy. Keep credentials local.
 
 ```sh
 npm run live -- --mode public --categories
